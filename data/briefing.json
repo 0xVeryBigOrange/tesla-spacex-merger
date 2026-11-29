@@ -1,38 +1,38 @@
 {
-  "as_of": "2026-11-28",
-  "updated_at": "2026-11-28T09:30:00+08:00",
+  "as_of": "2026-11-29",
+  "updated_at": "2026-11-29T09:30:00+08:00",
   "headline": {
-    "zh": "合并仍无协议与条款；感恩节后 TSLA 大涨 5.22% 收于 400 美元、SPCX 涨 4.83%，市场押注合并；马斯克称特定情景下 SpaceX 市值「会高得多」",
-    "en": "Still no merger agreement or terms; after Thanksgiving TSLA jumps 5.22% to $400 and SPCX gains 4.83% as markets price in a deal; Musk says SpaceX's market cap 'would be way higher' in one long-term scenario"
+    "zh": "周末无合并新进展：仍无协议、条款或公司声明；TSLA 最近收盘 400 美元（11/27），马斯克周末谈 SpaceX 算力出租与谷歌兴趣，未谈合并",
+    "en": "No merger news over the weekend: still no agreement, terms or company statement; TSLA last closed at $400 (27 Nov), and Musk's weekend posts covered SpaceX compute rentals and Google's interest, not the merger"
   },
   "summary": {
-    "zh": "截至 2026 年 11 月 28 日（亚洲/新加坡），Tesla 与 SpaceX（SPCX）仍未宣布合并协议、换股比例或监管文件，两家公司也没有新的官方声明。过去 24 小时没有新的合并进程报道，最新信息仍是 FT 11 月 24 日（未经公司确认）关于谈判委员会、顾问和年底目标的报道。市场方面，11 月 27 日（周五半日市）TSLA 收 400.00 美元（+5.22%），24/7 Wall St. 将其归因于合并预期；SPCX 收 133.59 美元（+4.83%），CNBC 归因于科技股反弹和马斯克扩大赠股计划。马斯克在 X 上回复一位用户对 SpaceX 2042 年的设想，称「在那种情景下，SpaceX 市值会高得多」，其余主要谈 Grok Bot 和 FSD，没有谈合并。",
-    "en": "As of 28 November 2026 (Asia/Singapore), Tesla and SpaceX (SPCX) still have no announced merger agreement, exchange ratio or regulatory filing, and no new official statements. There was no new reporting on the merger process in the past 24 hours; the latest remains the FT's 24 November report (not confirmed by the companies) on the negotiating committees, advisers and year-end target. In markets, on Friday 27 November (a half session) TSLA closed at $400.00 (+5.22%), which 24/7 Wall St. tied to merger speculation, and SPCX closed at $133.59 (+4.83%), which CNBC tied to a tech rebound and Musk's expanded share gift. On X, Musk replied to a user's 2042 scenario for SpaceX that 'in that scenario, SpaceX market cap would be way higher'; otherwise he mostly posted about Grok Bot and FSD, and did not discuss the merger."
+    "zh": "截至 2026 年 11 月 29 日（亚洲/新加坡），Tesla 与 SpaceX（SPCX）仍未宣布合并协议、换股比例或监管文件，两家公司没有新的官方声明。周末（11/28–29）没有权威媒体的新独家；部分网站 11/29 重新刊发的「马斯克力争在特朗普任内完成合并」实为彭博 10 月 22 日的旧报道，不是新消息。最新的进程信息仍是 FT 11 月 24 日（未经公司确认）关于谈判委员会、顾问和年底目标的报道。美股周末休市，TSLA 最近收盘仍为 11 月 27 日的 400.00 美元（+5.22%），SPCX 为 133.59 美元。马斯克周末在 X 上称谷歌有意向 SpaceX 租用更多算力、SpaceX 是「超级能干的硬件公司」进入数据中心领域，并转发 Starcloud CEO 称 SpaceX 十年后可能值逾 100 万亿美元的言论；没有谈合并。",
+    "en": "As of 29 November 2026 (Asia/Singapore), Tesla and SpaceX (SPCX) still have no announced merger agreement, exchange ratio or regulatory filing, and no new official statements. There was no new authoritative reporting over the weekend (28–29 November); a 'Musk races to lock in the merger before Trump leaves office' item republished by some sites on 29 November is Bloomberg's 22 October story, not new news. The latest process information remains the FT's 24 November report (not confirmed by the companies) on the negotiating committees, advisers and year-end target. US markets were closed for the weekend, so TSLA's last close is still $400.00 on 27 November (+5.22%) and SPCX's is $133.59. On X over the weekend, Musk said Google has expressed interest in renting more compute from SpaceX, called SpaceX a 'super capable hardware company' entering data centers, and reposted Starcloud's CEO saying SpaceX might be worth more than $100 trillion in 10 years; he did not discuss the merger."
   },
   "points": [
     {
-      "zh": "合并进程：过去 24 小时无新的确认或新报道。仍以 FT 11/24 报道为准（全股票、约 3.5 万亿美元、目标年底、「尚未接近达成」，未经公司确认）。",
-      "en": "Merger process: nothing new confirmed or newly reported in the past 24 hours. The FT's 24 November report remains the reference (all-stock, about $3.5 trillion, year-end target, 'not close'; not confirmed by the companies)."
+      "zh": "合并进程：周末无新的确认或新报道，仍以 FT 11/24 报道为准（全股票、约 3.5 万亿美元、目标年底、「尚未接近达成」，未经公司确认）。",
+      "en": "Merger process: nothing new confirmed or reported over the weekend. The FT's 24 November report remains the reference (all-stock, about $3.5 trillion, year-end target, 'not close'; not confirmed by the companies)."
     },
     {
-      "zh": "行情：TSLA 11/27 收 400.00 美元（+5.22%，区间 384.66–401.18，成交约 2,663 万股，低于均量）；SPCX 收 133.59 美元（+4.83%），接近 135 美元 IPO 价。上涨是市场定价，不是交易进展。",
-      "en": "Markets: TSLA closed at $400.00 on 27 November (+5.22%, range $384.66–$401.18, about 26.6 million shares, below average); SPCX closed at $133.59 (+4.83%), near its $135 IPO price. The move is market pricing, not deal progress."
+      "zh": "旧闻重发：GMT Eight 等 11/29 刊出的「争取 2027 年上半年宣布、在特朗普任内完成」来自彭博 10/22 报道（文中仍称「距中期选举不到两周」），不是新进展。",
+      "en": "Old story recirculating: the 'announce in the first half of 2027 and close during Trump's term' item run by GMT Eight and others on 29 November comes from Bloomberg's 22 October report (it still says the midterms are 'less than two weeks' away); it is not a new development."
     },
     {
-      "zh": "溢价与换股比例（分析师观点）：汇丰情景为按 30 日均价溢价 33%（每股 507 美元），Gary Black 估 25%（481 美元）并警告全股票报价可能把 SpaceX 压到 100 美元以下；RBC 称 TSLA 持有人可能接受无溢价合并。条款均未公布。",
-      "en": "Premium and exchange ratio (analyst views): HSBC's scenario is a 33% premium to the 30-day average ($507 a share); Gary Black sees 25% ($481) and warns an all-stock bid could push SpaceX below $100; RBC says TSLA holders might accept no premium. No terms have been published."
+      "zh": "马斯克 X：称谷歌有意向 SpaceX 租用更多算力；大块训练算力租价上涨、小块（约 5,000 张 GPU 以下）下跌；称 SpaceX 进入数据中心是「超级能干的硬件公司进入慢吞吞的领域」；转发 Starcloud CEO「SpaceX 十年后可能值逾 100 万亿美元」。未谈合并。",
+      "en": "Musk on X: said Google has expressed interest in renting more compute from SpaceX; rental prices for large coherent training blocks are rising while small blocks (below ~5k GPUs) are falling; described SpaceX entering data centers as 'a super capable hardware company' entering 'an arena of slowpokes'; reposted Starcloud's CEO saying SpaceX might be worth more than $100 trillion in 10 years. No merger comments."
     },
     {
-      "zh": "马斯克 X：回复用户对 SpaceX 2042 年（Starlink、百万颗 Starmind 卫星、登月登火）的设想，称「那种情景下 SpaceX 市值会高得多」；另发「Tesla super vision」谈 FSD v15。未谈合并。",
-      "en": "Musk on X: replied to a user's 2042 scenario for SpaceX (Starlink, a million Starmind satellites, Moon and Mars) that 'SpaceX market cap would be way higher'; also posted 'Tesla super vision' about FSD v15. No merger comments."
+      "zh": "估值之争（分析师观点，无新增）：汇丰情景 507 美元（33% 溢价）；Gary Black 估 25% 溢价（481 美元），24/7 Wall St. 11/28 转述其「等 SPCX 跌破 100 美元再买」；RBC 称 TSLA 持有人可能接受无溢价合并。条款均未公布。",
+      "en": "Valuation debate (analyst views, nothing new): HSBC's scenario is $507 (33% premium); Gary Black sees a 25% premium ($481), and 24/7 Wall St. on 28 November relayed his call to wait for SPCX below $100; RBC says TSLA holders might accept no premium. No terms have been published."
     },
     {
-      "zh": "日程：FT 报道的目标是年底前签约（1 月 3 日新国会就职前）；RBC 认为公告或在 2027 年初；欧盟 TCMV 辅助驾驶会议 12/15。",
-      "en": "Calendar: the FT reported a target to sign by year-end (before the new Congress sits on 3 January); RBC sees an announcement by early 2027; EU TCMV Assisted Driving meeting on 15 December."
+      "zh": "日程：特斯拉 12/3 年度股东大会（公开报道称议程中无合并议案）；SPCX 12/8 禁售期到期（单一来源）；欧盟 TCMV 辅助驾驶会议 12/15；FT 报道的签约目标为年底前，RBC 认为公告或在 2027 年初。",
+      "en": "Calendar: Tesla's annual meeting on 3 December (public reports say no merger proposal is on the agenda); SPCX lock-up expiry on 8 December (single source); EU TCMV Assisted Driving meeting on 15 December; the FT reported a year-end signing target, and RBC sees an announcement by early 2027."
     }
   ],
   "tsla_analysis": {
-    "zh": "TSLA 11 月 27 日（周五半日市）收 400.00 美元，较 11/25 的 380.14 美元上涨 19.86 美元（+5.22%），区间 384.66–401.18 美元，成交约 2,663 万股，低于均量；盘后约 398.85 美元。24/7 Wall St. 称涨势由合并预期带动，并指出 TSLA 过去 12 个月市盈率约 439 倍、上季营业利润同比下降约 56%，上涨能否延续取决于换股比例。SPCX 同日收 133.59 美元（+4.83%）。本期未见新的卖方评级变化。\n\nOptionCharts 显示 11 月 27 日 TSLA 期权成交 182 万张，与 20 日均量持平，成交认沽/认购比 0.69；30 日隐含波动率降至 49.75%（前次 54.38%），IV Rank 48.72%，IV 百分位 98.81%，历史波动率 65.12%；一年 IV 区间 36.84%（10/29）至 63.35%（11/20）。股价上涨伴随 IV 回落，卖出看跌期权的权利金比上周略低，但合并条款、年底时间窗和欧盟审批的不确定性仍在。以上为公开数据摘录，不是价格或波动率预测。",
-    "en": "TSLA closed at $400.00 in Friday 27 November's half session, up $19.86 (+5.22%) from $380.14 on 25 November, with a range of $384.66–$401.18 on about 26.6 million shares, below average; after hours it was about $398.85. 24/7 Wall St. said the rally was driven by merger speculation, noting a trailing P/E of about 439x and a roughly 56% year-on-year fall in last quarter's operating income, so whether the gain holds depends on the exchange ratio. SPCX closed at $133.59 (+4.83%) the same day. No new sell-side rating changes were seen.\n\nOptionCharts shows 1.82 million TSLA option contracts traded on 27 November, in line with the 20-day average, with a volume put/call ratio of 0.69; 30-day implied volatility fell to 49.75% (prior 54.38%), IV Rank 48.72%, IV percentile 98.81% and historical volatility 65.12%; the one-year IV range is 36.84% (29 October) to 63.35% (20 November). The rally came with lower IV, so put premiums are a little thinner than last week, but uncertainty over merger terms, the year-end window and EU approval remains. This is a summary of public data, not a forecast of price or volatility."
+    "zh": "美股周末休市，TSLA 最近正式收盘仍为 11 月 27 日（周五半日市）的 400.00 美元，较 11/25 的 380.14 美元上涨 5.22%（Yahoo Finance 日线）；该周累计较 11/20 的 345.82 美元上涨约 15.7%。SPCX 同日收 133.59 美元（+4.83%）。周末没有可引用的 TSLA/SPCX 场外或隔夜报价（24 小时交易平台周末不开市），本期也未见新的卖方评级变化；周一开盘前的方向主要取决于是否出现合并条款或时间表的新报道。\n\nOptionCharts 当前页面（反映 11/27 收盘）显示：30 日隐含波动率 49.75%，IV Rank 48.72%，IV 百分位 94.82%（前次快照 98.81%），历史波动率 66.53%；未平仓合约约 508 万张，未平仓认沽/认购比 0.75；一年 IV 区间 36.84%（10/29）至 63.35%（11/20）。该页面显示的 11/27 期权成交为 76.9 万张（认沽/认购比 0.93），与前一日快照的 182 万张不一致，成交量数字宜谨慎看待。IV 仍高于 10 月低点，卖出看跌期权的权利金较厚，但合并条款、12/3 股东大会和年底时间窗带来的跳空风险仍在。以上为公开数据摘录，不是价格或波动率预测。",
+    "en": "US markets were closed for the weekend, so TSLA's last official close is still $400.00 from Friday 27 November's half session, up 5.22% from $380.14 on 25 November (Yahoo Finance daily data) and about 15.7% above the 20 November close of $345.82. SPCX closed at $133.59 (+4.83%) the same day. There are no citable weekend or overnight TSLA/SPCX quotes (24-hour trading venues do not run on weekends), and no new sell-side rating changes were seen; Monday's direction mainly depends on whether new reporting on terms or timing emerges.\n\nOptionCharts' current page (reflecting the 27 November close) shows 30-day implied volatility of 49.75%, IV Rank 48.72%, IV percentile 94.82% (prior snapshot 98.81%) and historical volatility 66.53%; open interest is about 5.08 million contracts with an open-interest put/call ratio of 0.75; the one-year IV range is 36.84% (29 October) to 63.35% (20 November). The page shows 27 November option volume of 769,000 contracts (put/call 0.93), which does not match the prior snapshot's 1.82 million, so treat volume figures with caution. IV remains well above its October low, so put premiums are still rich, but gap risk from merger terms, the 3 December annual meeting and the year-end window remains. These are public data excerpts, not price or volatility forecasts."
   }
 }

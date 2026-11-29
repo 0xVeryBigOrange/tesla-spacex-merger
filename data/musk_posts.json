@@ -1,11 +1,63 @@
 {
-  "as_of": "2026-11-28",
-  "updated_at": "2026-11-28T09:30:00+08:00",
+  "as_of": "2026-11-29",
+  "updated_at": "2026-11-29T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-11-28T23:01:11.000Z",
+      "url": "https://x.com/elonmusk/status/2126813685230211481",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @MollySOShea：Starcloud CEO Philip Johnston（@PhilipJohnston）称 @elonmusk 低估了 SpaceX 的潜力：「我认为他们十年后可能值超过 100 万亿美元。」",
+        "en": "RT @MollySOShea: Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential: “I think they might be worth more than $100 trillion in 10 years.”"
+      },
+      "note": {
+        "zh": "转发第三方对 SpaceX 长期估值的极端乐观说法。与换股比例背后的 SpaceX 估值之争相关，但不是马斯克本人的估值，也没有提到合并。",
+        "en": "A repost of a third party's very bullish long-term SpaceX valuation. Relevant to the SpaceX valuation debate behind any exchange ratio, but it is not Musk's own estimate and does not mention the merger."
+      }
+    },
+    {
+      "date": "2026-11-28T21:11:32.000Z",
+      "url": "https://x.com/elonmusk/status/2126786091231391871",
+      "kind": "reply",
+      "text": {
+        "zh": "@tylerpalmer Leopold 跟我说他看好 SpaceX 🤷‍♂️",
+        "en": "@tylerpalmer Leopold tells me he’s bullish on SpaceX 🤷‍♂️"
+      },
+      "note": {
+        "zh": "回复一位用户对 Situational Awareness（Leopold Aschenbrenner）投资者信的调侃式总结（「SpaceX、特斯拉都归零」）。涉及 SpaceX 投资情绪，未谈合并。",
+        "en": "A reply to a user's tongue-in-cheek summary of Leopold Aschenbrenner's Situational Awareness investor letter ('SpaceX goes to zero, Tesla goes to zero'). It touches on SpaceX investor sentiment; no merger comment."
+      }
+    },
+    {
+      "date": "2026-11-28T07:06:15.000Z",
+      "url": "https://x.com/elonmusk/status/2126573369726578946",
+      "kind": "reply",
+      "text": {
+        "zh": "@TSLAFanMtl 人们根本不知道，当一家超级能干的硬件公司进入一个满是慢吞吞者的领域时会发生什么。\n\n「Hyposcalers」（迟缓规模商）会是更准确的叫法。",
+        "en": "@TSLAFanMtl People have no idea what happens when a super capable hardware company enters an arena of slowpokes. \n\nHyposcalers would be a more accurate description."
+      },
+      "note": {
+        "zh": "回复用户「未来 12 个月 SpaceX 最大的竞争优势是数据中心建设速度」的帖子，暗讽云计算巨头（hyperscalers）。关乎 SpaceX 算力业务，未谈合并。",
+        "en": "A reply to a user saying SpaceX's biggest edge over the next 12 months will be how fast it builds data centers, poking at the cloud hyperscalers. About SpaceX's compute business; no merger comment."
+      }
+    },
+    {
+      "date": "2026-11-28T06:52:23.000Z",
+      "url": "https://x.com/elonmusk/status/2126569877221621795",
+      "kind": "reply",
+      "text": {
+        "zh": "@XFreeze 不确定谁会买得更多，但谷歌已表示有兴趣向我们租用更多算力",
+        "en": "@XFreeze Not sure who will buy more, but Google has expressed interest in renting more compute from us"
+      },
+      "note": {
+        "zh": "回复用户「谷歌最终向 SpaceX 买的算力可能比 Anthropic 还多」。随后他补充称大块训练算力租价在上涨、5,000 张 GPU 以下的小块在下跌。涉及 SpaceX 算力出租收入（SPCX 估值的一部分），未谈合并。",
+        "en": "A reply to a user suggesting Google may end up buying more compute from SpaceX than Anthropic. He followed up that rental prices for large coherent training blocks are rising while blocks below ~5k GPUs are falling. Relevant to SpaceX's compute-rental revenue (part of SPCX's valuation); no merger comment."
+      }
+    },
     {
       "date": "2026-11-27T20:37:35.000Z",
       "url": "https://x.com/elonmusk/status/2126415158033658224",
