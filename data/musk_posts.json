@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-11-29",
-  "updated_at": "2026-11-29T09:30:00+08:00",
+  "as_of": "2026-11-30",
+  "updated_at": "2026-11-30T09:40:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-11-29T18:32:41.000Z",
+      "url": "https://x.com/elonmusk/status/2127108500866126131",
+      "kind": "post",
+      "text": {
+        "zh": "正在把 @SpaceX 的 Colossus 2 以 50 万伏接入 TVA！⚡️ 这将再提供近 1 吉瓦的电力。",
+        "en": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power."
+      },
+      "note": {
+        "zh": "马斯克把 Colossus 2 算力集群称作 SpaceX 的设施，与他近期强调的 SpaceX 算力/数据中心业务相关；没有提到合并。",
+        "en": "Musk refers to the Colossus 2 compute cluster as a SpaceX facility, in line with his recent emphasis on SpaceX's compute and data-center business; he did not mention the merger."
+      }
+    },
+    {
+      "date": "2026-11-29T08:40:42.000Z",
+      "url": "https://x.com/elonmusk/status/2126959524456079404",
+      "kind": "post",
+      "text": {
+        "zh": "特斯拉 Model Y 是地球上最畅销的汽车（引用一条称 Model Y 为 2026 年欧洲第二畅销车型的帖子）",
+        "en": "Tesla Model Y is the best-selling car on Earth"
+      },
+      "note": {
+        "zh": "关于特斯拉汽车业务，与合并无直接关系；收录以反映合并谈判期间他对特斯拉基本面的表态。",
+        "en": "About Tesla's car business, not directly about the merger; included to show his messaging on Tesla's fundamentals during the talks."
+      }
+    },
     {
       "date": "2026-11-28T23:01:11.000Z",
       "url": "https://x.com/elonmusk/status/2126813685230211481",

@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-11-29",
-  "updated_at": "2026-11-29T09:30:00+08:00",
+  "as_of": "2026-11-30",
+  "updated_at": "2026-11-30T09:40:00+08:00",
   "items": [
+    {
+      "date": "2026-11-29",
+      "status": "rumor",
+      "title": {
+        "zh": "WSJ：SpaceX 与特斯拉接近全股票合并，协议可能在年底前或稍后达成",
+        "en": "WSJ: SpaceX and Tesla close in on an all-stock merger; a deal could come before year-end or soon after"
+      },
+      "summary": {
+        "zh": "《华尔街日报》记者 Becky Peterson、Ben Dummett 于美东 11 月 29 日（周日）援引知情人士报道，SpaceX 与特斯拉正在商谈全股票合并，可能在年底前或之后不久达成协议，但谈判也可能拖得更久。据 Aju Press 转述该报道：SpaceX 估值约 1.8 万亿美元、特斯拉约 1.6 万亿美元；独立董事委员会正在谈换股比例，投资者和顾问认为可能需要约 20% 或更高的溢价才能获得特斯拉股东支持；批准需要超过半数特斯拉股份投赞成票。公司未确认，尚无协议或条款公告。",
+        "en": "The Wall Street Journal's Becky Peterson and Ben Dummett reported on Sunday 29 November (US time), citing people familiar with the matter, that SpaceX and Tesla are discussing an all-stock merger and could reach an agreement before the end of the year or soon after, though talks could drag on. According to Aju Press's account of the report, SpaceX is valued at about $1.8 trillion and Tesla at about $1.6 trillion; independent board committees are negotiating the exchange ratio, and investors and advisers think a premium of around 20% or more may be needed to win Tesla shareholders' backing; approval would need votes representing more than half of Tesla's shares. The companies have not confirmed it, and no agreement or terms have been announced."
+      },
+      "source": "The Wall Street Journal (via TheFly/TipRanks; Aju Press)",
+      "url": "https://www.tipranks.com/news/the-fly/spacex-tesla-close-to-all-stock-merger-wsj-says-thefly-news"
+    },
     {
       "date": "2026-11-27",
       "status": "confirmed",
