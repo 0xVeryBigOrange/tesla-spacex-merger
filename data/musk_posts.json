@@ -1,11 +1,24 @@
 {
-  "as_of": "2026-11-30",
-  "updated_at": "2026-11-30T09:40:00+08:00",
+  "as_of": "2026-12-01",
+  "updated_at": "2026-12-01T09:35:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-11-30T16:56:00.000Z",
+      "url": "https://x.com/elonmusk/status/2127446558535028880",
+      "kind": "post",
+      "text": {
+        "zh": "没错，我们曾获得动用土地征用权的机会，但拒绝使用，也没有用施压手段逼房主出售。",
+        "en": "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell"
+      },
+      "note": {
+        "zh": "引用一篇讲述 SpaceX 在德州 Boca Chica 收购村庄建星舰基地、绕开不愿搬走住户的帖子；与 SpaceX 形象相关，没有提到合并。",
+        "en": "Quotes a post about SpaceX buying out Boca Chica Village in Texas for its Starship site and building around holdouts; relevant to SpaceX's image, no mention of the merger."
+      }
+    },
     {
       "date": "2026-11-29T18:32:41.000Z",
       "url": "https://x.com/elonmusk/status/2127108500866126131",

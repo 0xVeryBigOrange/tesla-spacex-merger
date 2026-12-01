@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-11-30",
-  "updated_at": "2026-11-30T09:40:00+08:00",
+  "as_of": "2026-12-01",
+  "updated_at": "2026-12-01T09:35:00+08:00",
   "items": [
+    {
+      "date": "2026-11-30",
+      "status": "rumor",
+      "title": {
+        "zh": "WSJ 续报：合并谈判推进，部分参与者曾希望在 12/3 特斯拉股东大会前达成协议",
+        "en": "WSJ: merger talks advance; some involved had hoped to reach a deal by Tesla's 3 December annual meeting"
+      },
+      "summary": {
+        "zh": "据 Yahoo Finance 11/30 转述《华尔街日报》报道，SpaceX 与特斯拉的全股票合并谈判正在推进，可能在年底前达成协议；换股比例和溢价仍未敲定，部分参与者曾希望在周四（12/3）特斯拉年度股东大会前达成协议，投资者和顾问认为特斯拉股东可能需要约 20% 或更高溢价。CNBC 称预测市场 Kalshi 上「2027 年 1 月 16 日前宣布合并」的概率升至 74%。公司未确认，尚无协议或条款公告。",
+        "en": "According to Yahoo Finance's 30 November account of the Wall Street Journal's reporting, all-stock merger talks between SpaceX and Tesla are advancing toward a possible agreement by year-end; the exchange ratio and premium remain unresolved, some people involved had hoped to reach an agreement by Tesla's annual meeting on Thursday (3 December), and investors and advisers think Tesla holders would likely need a premium of about 20% or more. CNBC said Kalshi odds of a merger being announced by 16 January 2027 rose to 74%. The companies have not confirmed it, and no agreement or terms have been announced."
+      },
+      "source": "The Wall Street Journal via Yahoo Finance; CNBC",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-rises-spacex-shares-slip-as-merger-talks-advance-135950990.html"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "confirmed",
+      "title": {
+        "zh": "里昂证券（CLSA）把特斯拉上调至「跑赢大市」，目标价 520 美元，假设合并溢价 35%",
+        "en": "CLSA upgrades Tesla to Outperform with a $520 target, modelling a 35% merger premium"
+      },
+      "summary": {
+        "zh": "CLSA 分析师 Christopher Richter 11/30 将特斯拉评级从「持有」上调至「跑赢大市」，目标价从 400 美元升至 520 美元，理由是合并可能性上升，并假设特斯拉股东获得 35% 溢价。同日 Wedbush/Yorkville 的 Dan Ives 称交易可能需要按约每股 500 美元给特斯拉估值（较 11/27 收盘约 25% 溢价）；Yahoo Finance 还提到 HSBC 假设较 30 日均价溢价 33%、RBC 10 月模型为每股 480 美元。这些是分析师假设，不是交易条款。",
+        "en": "On 30 November CLSA analyst Christopher Richter upgraded Tesla to Outperform from Hold and raised the price target to $520 from $400, citing a more likely merger and assuming a 35% premium for Tesla holders. The same day Dan Ives said a deal would likely need to value Tesla at about $500 a share (about a 25% premium to the 27 November close); Yahoo Finance also cited HSBC assuming a 33% premium to the 30-day average and RBC's October model of $480 a share. These are analyst assumptions, not deal terms."
+      },
+      "source": "CNBC; Yahoo Finance",
+      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+    },
     {
       "date": "2026-11-29",
       "status": "rumor",
