@@ -1,11 +1,63 @@
 {
-  "as_of": "2026-12-01",
-  "updated_at": "2026-12-01T09:35:00+08:00",
+  "as_of": "2026-12-02",
+  "updated_at": "2026-12-02T09:45:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-02T00:37:50.000Z",
+      "url": "https://x.com/elonmusk/status/2127925169654317259",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @TeslaSI：Groktimus 是由 SpaceXSI 与 Tesla SI 团队联合开发的实时电脑操作模型。它以实时视频像素为输入，端到端输出原始鼠标和键盘操作。在这场直播中，它正在玩《暗黑破坏神 IV》新赛季……",
+        "en": "RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by the SpaceXSI <> Tesla SI teams. This model takes in real-time video pixels as input and produces raw mouse and keyboard actions as output end-to-end. In this livestream, it's playing the new season of Diablo IV…"
+      },
+      "note": {
+        "zh": "两家公司 AI 团队联合开发模型的又一例证，属于业务纽带；帖子没有提到合并。",
+        "en": "Another example of the two companies' AI teams building a model together, a business tie; the post does not mention the merger."
+      }
+    },
+    {
+      "date": "2026-12-01T20:47:37.000Z",
+      "url": "https://x.com/elonmusk/status/2127867234987221206",
+      "kind": "post",
+      "text": {
+        "zh": "和 Groktimus 及几位朋友一起玩《暗黑破坏神》",
+        "en": "Playing Diablo with Groktimus and some friends"
+      },
+      "note": {
+        "zh": "引用 Groktimus《暗黑破坏神 IV》直播；该模型据 @TeslaSI 称由 SpaceX 与特斯拉团队联合开发。未提合并。",
+        "en": "Quotes the Groktimus Diablo IV livestream; per @TeslaSI the model was built jointly by SpaceX and Tesla teams. No mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-01T14:11:57.000Z",
+      "url": "https://x.com/elonmusk/status/2127767663716040768",
+      "kind": "post",
+      "text": {
+        "zh": "性能明显高于标准 Vera Rubin 机架。高多少？你们会看到的。",
+        "en": "Performance is significantly higher than a standard Vera Rubin rack.\n\nHow much higher? \n\nYou’ll see."
+      },
+      "note": {
+        "zh": "引用 SpaceX 与英伟达联合发布的太空计算平台 Kyber Galaxy（基于 Vera Rubin NVL72）。与 SpaceX 的 AI 算力叙事和估值相关，不涉及特斯拉或合并。",
+        "en": "Quotes the SpaceX–NVIDIA launch of Kyber Galaxy, a space-qualified compute platform based on Vera Rubin NVL72. Relevant to SpaceX's AI compute story and valuation; it does not involve Tesla or the merger."
+      }
+    },
+    {
+      "date": "2026-12-01T06:25:55.000Z",
+      "url": "https://x.com/elonmusk/status/2127650380616266176",
+      "kind": "reply",
+      "text": {
+        "zh": "❤️",
+        "en": "❤️"
+      },
+      "note": {
+        "zh": "回复一条帖子：「为 TVA、SpaceX 和特斯拉团队创纪录地让美国最大的并网电池通电感到骄傲」，并称该负荷适用与 TVA 制定的新数据中心电价。体现特斯拉储能与 SpaceX 算力的业务往来；未提合并。",
+        "en": "Replying to a post saying it was 'incredibly proud of the teams at TVA, SpaceX, and Tesla for achieving energization on the largest grid-connected battery in the USA in record time', with the load paying a new data-centre rate developed with TVA. Shows Tesla energy storage serving SpaceX compute; no mention of the merger."
+      }
+    },
     {
       "date": "2026-11-30T16:56:00.000Z",
       "url": "https://x.com/elonmusk/status/2127446558535028880",

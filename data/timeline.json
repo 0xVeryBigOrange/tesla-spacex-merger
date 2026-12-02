@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-01",
-  "updated_at": "2026-12-01T09:35:00+08:00",
+  "as_of": "2026-12-02",
+  "updated_at": "2026-12-02T09:45:00+08:00",
   "items": [
+    {
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "title": {
+        "zh": "TSLA 连续第二天上涨，收 424.46 美元（+2.59%），创 7 月初以来新高；SPCX 收 137.50 美元（-0.30%）",
+        "en": "TSLA rises for a second session, closing at $424.46 (+2.59%), its highest since early July; SPCX closes at $137.50 (-0.30%)"
+      },
+      "summary": {
+        "zh": "美东 12/1 周二，市场继续消化 WSJ 关于全股票合并谈判推进的报道。特斯拉收 424.46 美元，较前收 413.73 美元上涨 2.59%，较 WSJ 报道前（11/27 收 400 美元）累计约涨 6%；SpaceX（SPCX）收 137.50 美元，小跌 0.30%。仍无协议、换股比例或公司声明。",
+        "en": "On Tuesday 1 December (US time) markets kept digesting the WSJ report that all-stock merger talks are advancing. Tesla closed at $424.46, up 2.59% from $413.73 and about 6% above the pre-report close of $400 on 27 November; SpaceX (SPCX) closed at $137.50, down 0.30%. There is still no agreement, exchange ratio or company statement."
+      },
+      "source": "Yahoo Finance; Yahoo Finance chart data",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-5-month-high-fueled-by-spacex-merger-talk-211048081.html"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "confirmed",
+      "title": {
+        "zh": "美银重申特斯拉「买入」、目标价 460 美元：按 25% 溢价测算每股约 467 美元，特斯拉股东约持合并后公司 48%",
+        "en": "Bank of America reiterates Buy and $460 target on Tesla: a 25% premium scenario implies about $467 a share and roughly 48% of the combined company for Tesla holders"
+      },
+      "summary": {
+        "zh": "美银称潜在合并是特斯拉股东的额外上行空间，换股比例是独立董事委员会的核心未决问题。以 10/20 未受影响股价加 25% 溢价计，对应每股 467 美元（较当时股价约 13% 上行），特斯拉股东约持 48%，马斯克在合并后公司的投票权约 52%。最大监管风险在中国（上海工厂约占特斯拉全球产量一半），欧美也可能审查 SpaceX 军方合同。这是券商测算，不是交易条款。",
+        "en": "BofA called a potential merger additional upside for Tesla holders and named the exchange ratio as the key open issue for the independent committees. A 25% premium on unaffected 20 October prices implies $467 a share (about 13% upside at the time), roughly 48% ownership for Tesla holders and about 52% voting control for Musk. China is the biggest regulatory risk (Shanghai builds about half of Tesla's output), with possible US and European scrutiny of SpaceX's defence contracts. This is a broker scenario, not deal terms."
+      },
+      "source": "Proactive Investors (Bank of America note)",
+      "url": "https://www.proactiveinvestors.com/companies/news/1102766/tesla-spacex-merger-as-potential-upside-for-shareholders-says-bank-of-america-1102766.html"
+    },
     {
       "date": "2026-11-30",
       "status": "rumor",
