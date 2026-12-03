@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-02",
-  "updated_at": "2026-12-02T09:45:00+08:00",
+  "as_of": "2026-12-03",
+  "updated_at": "2026-12-03T09:30:00+08:00",
   "headline": {
-    "zh": "TSLA 再涨 2.6% 至 424.46 美元、创 7 月以来新高；美银测算 25% 溢价对应每股约 467 美元；合并仍无协议，12/3 股东大会议程无合并议案（传闻与券商测算，未经公司确认）",
-    "en": "TSLA gains another 2.6% to $424.46, its highest since July; BofA's 25%-premium scenario implies about $467 a share; still no merger agreement, and the 3 December annual meeting has no merger item (reports and broker scenarios, not confirmed by the companies)"
+    "zh": "特斯拉股东大会今晚召开（新加坡 12/4 05:00），无合并议案；ISS、Glass Lewis 反对合并谈判董事 Denholm 连任；Kimbal Musk 公开支持合并；TSLA 持平于 424.59 美元（未经公司确认）",
+    "en": "Tesla's annual meeting is tonight (5 am on 4 December, Singapore) with no merger item; ISS and Glass Lewis oppose re-electing merger negotiator Denholm; Kimbal Musk backs the merger; TSLA flat at $424.59 (not confirmed by the companies)"
   },
   "summary": {
-    "zh": "截至 2026 年 12 月 2 日（亚洲/新加坡），特斯拉与 SpaceX 仍没有合并协议、换股比例或监管文件，两家公司也没有新的官方声明；过去 24 小时没有新的独家报道，市场仍在消化 WSJ 关于全股票合并谈判推进、可能在年底前后达成的报道。美东 12/1，TSLA 收 424.46 美元（+2.59%），为 7 月初以来最高，较 WSJ 报道前累计约涨 6%；SPCX 收 137.50 美元（-0.30%）。美银重申「买入」、目标价 460 美元，测算 25% 溢价对应每股约 467 美元、特斯拉股东约持 48%，并把中国监管列为最大风险。周四（12/3）特斯拉年度股东大会只表决董事连任、薪酬咨询投票和审计师，代理材料未涉及合并。马斯克在 X 上仍未谈合并，但转发了 @TeslaSI 称 Groktimus 由 SpaceX 与特斯拉 AI 团队联合开发，并点赞式回复 TVA–SpaceX–特斯拉并网电池的帖子。",
-    "en": "As of 2 December 2026 (Asia/Singapore), Tesla and SpaceX still have no merger agreement, exchange ratio or regulatory filing, and neither company has issued a new statement; there was no new scoop in the past 24 hours, and markets are still digesting the WSJ report that all-stock talks are advancing toward a possible deal around year-end. On 1 December (US time) TSLA closed at $424.46 (+2.59%), its highest since early July and about 6% above the pre-report close; SPCX closed at $137.50 (-0.30%). Bank of America reiterated Buy with a $460 target, estimating that a 25% premium implies about $467 a share and roughly 48% ownership for Tesla holders, and named China as the biggest regulatory risk. Thursday's (3 December) Tesla annual meeting will vote only on director re-elections, an advisory pay vote and the auditor; the proxy does not cover a merger. Musk still did not discuss the merger on X, but reposted @TeslaSI saying Groktimus was built jointly by SpaceX and Tesla AI teams, and replied with a heart to a post on the TVA–SpaceX–Tesla grid battery."
+    "zh": "截至 2026 年 12 月 3 日（亚洲/新加坡），特斯拉与 SpaceX 仍没有合并协议、换股比例或监管文件，两家公司没有新的官方声明，过去 24 小时也没有新的独家报道。焦点转向美东 12/3 16:00（新加坡 12/4 05:00）的特斯拉年度股东大会：议程只有董事连任、薪酬咨询投票和审计师，唯一有争议的是董事会主席 Denholm 连任，ISS 和 Glass Lewis 都建议反对，而她正是三名合并谈判董事之一（Electrek）。两家公司董事 Kimbal Musk 在多哈 WSJ 会议上公开支持合并，但称自己回避表决。Fortune 指出，特斯拉章程要求全部流通股过半数批准，约需 19.8 亿股赞成。美东 12/2，TSLA 收 424.59 美元（+0.03%），SPCX 收 139.87 美元（+1.72%）。马斯克在 X 上仍未谈合并，转发了自己对太空 AI 算力的预测和英伟达×SpaceX Kyber Galaxy 的帖子。",
+    "en": "As of 3 December 2026 (Asia/Singapore), Tesla and SpaceX still have no merger agreement, exchange ratio or regulatory filing, neither company has issued a new statement, and there was no new scoop in the past 24 hours. Attention shifts to Tesla's annual meeting at 4 pm ET on 3 December (5 am on 4 December in Singapore): the ballot covers only director re-elections, an advisory pay vote and the auditor; the one contested item is chair Robyn Denholm's re-election, which ISS and Glass Lewis oppose, and she is one of the three directors negotiating the merger (Electrek). Kimbal Musk, a director of both companies, publicly backed the merger at a WSJ event in Doha but said he is recused. Fortune notes Tesla's charter requires a majority of all outstanding shares, about 1.98 billion votes in favour. On 2 December (US time) TSLA closed at $424.59 (+0.03%) and SPCX at $139.87 (+1.72%). Musk still did not discuss the merger on X; he reposted his own forecast for AI compute in space and a post on the NVIDIA–SpaceX Kyber Galaxy."
   },
   "points": [
     {
@@ -15,16 +15,16 @@
       "en": "Status (confirmed): both companies have only disclosed in their 10-Qs that special committees are evaluating a combination; no agreement, timetable or exchange ratio; no new scoop or company statement in the past 24 hours."
     },
     {
-      "zh": "传闻（WSJ）：全股票合并谈判推进，可能在年底前或稍后达成，也可能拖更久；溢价约 20% 以上被认为可能需要。",
-      "en": "Report (WSJ): all-stock talks are advancing toward a possible deal by year-end or soon after, though they could drag on; a premium of about 20% or more is seen as possibly needed."
+      "zh": "传闻（WSJ）：全股票合并、SpaceX 收购特斯拉，谈判推进，可能在年底前或稍后达成；溢价约 20% 以上被认为可能需要。Gary Black 认为从市盈率看只有「特斯拉收购 SpaceX」才增厚每股收益。",
+      "en": "Report (WSJ): an all-stock deal with SpaceX acquiring Tesla is advancing toward a possible agreement by year-end or soon after; a premium of about 20% or more is seen as possibly needed. Gary Black argues that on P/E only a Tesla-buys-SpaceX structure is accretive."
     },
     {
-      "zh": "券商：美银重申买入/460 美元，25% 溢价对应约 467 美元/股、特斯拉股东约 48%、马斯克投票权约 52%；其他假设：CLSA 35%（520 美元）、Ives 约 500 美元、HSBC 33%。",
-      "en": "Brokers: BofA reiterates Buy/$460; a 25% premium implies about $467 a share, about 48% for Tesla holders and about 52% voting control for Musk; other assumptions: CLSA 35% ($520), Ives about $500, HSBC 33%."
+      "zh": "股东大会（今晚）：ISS、Glass Lewis 均建议反对 Denholm 连任，她是特斯拉三名合并谈判董事之一；Fortune：合并需全部流通股过半数（约 19.8 亿股）赞成，未投票等同反对。",
+      "en": "Annual meeting (tonight): ISS and Glass Lewis both recommend voting against Denholm, one of Tesla's three merger negotiators; Fortune: a merger needs a majority of all outstanding shares (about 1.98 billion), so unvoted shares count as no."
     },
     {
-      "zh": "马斯克 X：未谈合并；转发 @TeslaSI「Groktimus 由 SpaceXSI 与 Tesla SI 团队联合开发」；引用 SpaceX×英伟达太空算力平台 Kyber Galaxy；以 ❤️ 回复 TVA、SpaceX、特斯拉团队让全美最大并网电池通电的帖子。",
-      "en": "Musk on X: no merger comments; reposted @TeslaSI saying 'Groktimus' was jointly developed by the SpaceXSI <> Tesla SI teams; quoted the SpaceX–NVIDIA Kyber Galaxy space compute platform; replied with a heart to a post on TVA, SpaceX and Tesla teams energizing the largest grid-connected battery in the US."
+      "zh": "马斯克 X：未谈合并；转发 @XFreeze 整理的自己的预测「五年内每年发射的太空 AI 算力将超过地球累计总量」；转发英伟达×SpaceX Kyber Galaxy 太空超算帖；Kimbal Musk 公开支持合并但称回避表决。",
+      "en": "Musk on X: no merger comments; reposted @XFreeze's summary of his forecast that within five years SpaceX will launch more AI compute into space each year than the cumulative total on Earth; reposted a post on the NVIDIA–SpaceX Kyber Galaxy space supercomputer; Kimbal Musk publicly backed the merger but said he is recused."
     },
     {
       "zh": "日程：12/3（周四）美东 16:00、新加坡 12/4 05:00 特斯拉年度股东大会（无合并议案，但市场关注马斯克是否表态）；TIKR 称 SpaceX IPO 禁售期 12/8 结束。",
@@ -32,7 +32,7 @@
     }
   ],
   "tsla_analysis": {
-    "zh": "TSLA 12/1 收 424.46 美元，较前收 413.73 美元上涨 2.59%，为 7 月初以来最高（Yahoo Finance）；成交约 3,500 万股（Yahoo 日线数据）。SPCX 收 137.50 美元，-0.30%。两天里特斯拉涨、SpaceX 基本持平，市场在交易「特斯拉股东拿到溢价」的预期。以 12/1 收盘计，SPCX/TSLA 价格比约 1:3.09；若按 500 美元/股（Ives 的说法）折算约需 3.6 股 SPCX 换 1 股 TSLA（朝鲜日报测算）。美银 467 美元情景仅比现价高约 10%，说明现价已计入相当部分溢价预期；若谈判破裂或推迟，下行风险随之增大。\n\nOptionCharts（12/1 数据）：期权成交约 151 万张，低于 30 日均值 183 万，成交认沽/认购比 0.50（偏多）；30 日隐含波动率 43.52%（前一交易日 45.74%），IV Rank 25.2%，IV 百分位 56.57%（此前显示的 94.82% 已更新），历史波动率 66.67%；未平仓约 546 万张，未平仓认沽/认购比 0.79。隐含波动率继续回落且远低于历史波动率，卖出看跌期权收到的权利金比上周少；但 12/3 股东大会、可能的协议公告和 12/8 禁售期结束都可能带来跳空。以上为公开数据摘录，不是价格或波动率预测。",
-    "en": "TSLA closed at $424.46 on 1 December, up 2.59% from $413.73 and its highest since early July (Yahoo Finance), on about 35 million shares (Yahoo daily data). SPCX closed at $137.50, down 0.30%. Over two sessions Tesla rose while SpaceX was roughly flat, so the market is trading the expectation of a premium for Tesla holders. At 1 December closes, one TSLA share is worth about 3.09 SPCX shares; $500 a share (Ives's figure) would need about 3.6 SPCX shares per TSLA share (Chosun Ilbo's calculation). BofA's $467 scenario is only about 10% above the current price, so much of a premium already appears priced in; downside risk rises if talks fail or slip.\n\nOptionCharts (1 December data): about 1.51 million contracts traded, below the 30-day average of 1.83 million, with a volume put/call ratio of 0.50 (bullish); 30-day implied volatility 43.52% (45.74% the previous session), IV Rank 25.2%, IV percentile 56.57% (the earlier 94.82% reading has now updated), historical volatility 66.67%; open interest about 5.46 million contracts, open-interest put/call 0.79. Implied volatility keeps easing and sits well below historical volatility, so put sellers collect less premium than last week, but the 3 December annual meeting, a possible deal announcement and the 8 December lock-up expiry could still cause gaps. These are public data excerpts, not a price or volatility forecast."
+    "zh": "TSLA 12/2 收 424.59 美元，较前收 424.46 美元仅涨 0.03%，盘中 415.4–427.9 美元，成交约 2,500–2,600 万股，低于前一日约 3,500 万股（Yahoo Finance / Stock Analysis）；盘后约 423–424 美元。SPCX 收 139.87 美元，+1.72%。以收盘价计 1 股 TSLA 约等于 3.04 股 SPCX。连涨两天后特斯拉在股东大会前横盘，SpaceX 反弹，市场在等大会和可能的协议公告。\n\nOptionCharts（12/2 数据）：期权成交约 194 万张，高于 20 日均值 174 万，成交认沽/认购比 0.74（较前一日 0.50 回升）；30 日隐含波动率 42.89%（前一交易日 43.52%），IV Rank 约 23，处于一年区间偏低位置。隐含波动率继续小幅回落，卖出看跌期权的权利金较上周偏薄；但今晚股东大会、可能的协议公告和 12/8 禁售期结束都可能带来跳空。以上为公开数据摘录，不是价格或波动率预测。",
+    "en": "TSLA closed at $424.59 on 2 December, up just 0.03% from $424.46, trading between $415.4 and $427.9 on about 25–26 million shares, below the prior day's roughly 35 million (Yahoo Finance / Stock Analysis); after hours it was around $423–424. SPCX closed at $139.87, up 1.72%. At the closes one TSLA share equals about 3.04 SPCX shares. After two up days Tesla moved sideways ahead of the meeting while SpaceX rebounded, as the market waits for the meeting and any deal announcement.\n\nOptionCharts (2 December data): about 1.94 million contracts traded, above the 20-day average of 1.74 million, with a volume put/call ratio of 0.74 (up from 0.50); 30-day implied volatility 42.89% (43.52% the previous session), IV Rank about 23, in the lower part of its one-year range. Implied volatility edged lower again, so put-selling premium is thinner than last week; but tonight's meeting, a possible deal announcement and the 8 December lock-up expiry could all cause gaps. These are public data excerpts, not price or volatility forecasts."
   }
 }
