@@ -1,7 +1,49 @@
 {
-  "as_of": "2026-12-03",
-  "updated_at": "2026-12-03T09:30:00+08:00",
+  "as_of": "2026-12-04",
+  "updated_at": "2026-12-04T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-03",
+      "status": "confirmed",
+      "title": {
+        "zh": "股东大会：Denholm 称与 SpaceX「在取得进展，但尚未达成协议，也不能保证会达成」；合并问题不接受提问；三名董事全部连任",
+        "en": "Annual meeting: Denholm says Tesla is \"making progress\" with SpaceX but has \"not yet reached an agreement, and we cannot guarantee that we will\"; merger questions barred; all three directors re-elected"
+      },
+      "summary": {
+        "zh": "美东 12/3 在得州超级工厂举行的特斯拉年度股东大会上，董事会主席 Robyn Denholm 表示，她领导特斯拉特别委员会与 SpaceX 谈判，「我们在取得进展，但尚未达成协议，也不能保证会达成」，仍在与顾问和 SpaceX 方面处理一系列复杂问题。公司不接受关于合并的股东提问，马斯克也未谈合并，主要讲 Optimus 机器人。尽管 ISS 和 Glass Lewis 建议反对，马斯克、Denholm、JB Straubel 均获连任；2025 年高管薪酬咨询投票通过。公司未公布具体票数。",
+        "en": "At Tesla's annual meeting at Giga Texas on 3 December (US time), chair Robyn Denholm said she leads the special committee negotiating with SpaceX: \"While we are making progress, we have not yet reached an agreement, and we cannot guarantee that we will,\" adding that they are working through a number of complex issues with advisers and SpaceX counterparts. Shareholder questions on the merger were not taken and Musk did not discuss it, focusing on Optimus. Despite ISS and Glass Lewis opposition, Musk, Denholm and JB Straubel were all re-elected, and the advisory vote on 2025 executive pay passed. Vote totals were not disclosed."
+      },
+      "source": "TechCrunch; CNBC; Reuters",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "rumor",
+      "title": {
+        "zh": "CNBC（David Faber）：两家特别委员会正「激烈谈判」，目标在圣诞节前宣布合并",
+        "en": "CNBC (David Faber): the two special committees are in \"heated negotiations\" and aim to announce a merger by Christmas"
+      },
+      "summary": {
+        "zh": "CNBC 援引知情人士称，特斯拉与 SpaceX 正赶在圣诞节前就合并达成一致，谈判进展很快，比 WSJ 11/29 所说的「年底前或稍后」更紧。投资者最关注换股比例；Stock Analysis 估算若给特斯拉约 20% 溢价，约合每股 TSLA 换 3.66 股 SPCX。两家公司未回应置评，消息发布后两只股票几乎没动。",
+        "en": "Citing people familiar with the matter, CNBC reported that Tesla and SpaceX are rushing to agree a merger before Christmas, with talks moving quickly, a tighter timeline than the WSJ's 29 November \"by year-end or soon after\". The exchange ratio is the key term; Stock Analysis estimates that a roughly 20% premium for Tesla would mean about 3.66 SPCX shares per TSLA share. Neither company commented, and both stocks barely moved on the report."
+      },
+      "source": "CNBC; Stock Analysis",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "confirmed",
+      "title": {
+        "zh": "TSLA 收 424.76 美元（+0.04%）；SPCX 收 138.74 美元（-0.81%）",
+        "en": "TSLA closes at $424.76 (+0.04%); SPCX closes at $138.74 (-0.81%)"
+      },
+      "summary": {
+        "zh": "美东 12/3 周四股东大会当天，特斯拉收 424.76 美元，涨 0.04%，盘中 418.08–430.50 美元，成交约 2,500 万股，盘后约 423 美元；SpaceX（SPCX）收 138.74 美元，跌 0.81%，成交约 6,870 万股。以收盘价计 1 股 TSLA 约等于 3.06 股 SPCX。",
+        "en": "On Thursday 3 December (US time), the day of the annual meeting, Tesla closed at $424.76, up 0.04%, trading between $418.08 and $430.50 on about 25 million shares, and around $423 after hours; SpaceX (SPCX) closed at $138.74, down 0.81%, on about 68.7 million shares. At the closes one TSLA share equals about 3.06 SPCX shares."
+      },
+      "source": "Stock Analysis; Yahoo Finance",
+      "url": "https://stockanalysis.com/stocks/tsla/history/"
+    },
     {
       "date": "2026-12-02",
       "status": "confirmed",

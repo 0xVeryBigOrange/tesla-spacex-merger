@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-03",
-  "updated_at": "2026-12-03T09:30:00+08:00",
+  "as_of": "2026-12-04",
+  "updated_at": "2026-12-04T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-04T00:55:48.000Z",
+      "url": "https://x.com/elonmusk/status/2128654467323343233",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @Tesla：得州现在已有超过 1,000 辆 Cybercab，我们整个车队的自动驾驶里程已超过 1,000 万英里。Robotaxi 带来……",
+        "en": "RT @Tesla: There are now over 1,000 Cybercabs in Texas  And our entire fleet has driven over 10 million autonomous miles  Robotaxi brings f…"
+      },
+      "note": {
+        "zh": "股东大会后转发的特斯拉自动驾驶进展，未提合并。",
+        "en": "A repost on Tesla's autonomy progress after the annual meeting; it does not mention the merger."
+      }
+    },
+    {
+      "date": "2026-12-03T21:08:48.000Z",
+      "url": "https://x.com/elonmusk/status/2128597342056014012",
+      "kind": "post",
+      "text": {
+        "zh": "特斯拉股东大会正在进行！",
+        "en": "Tesla shareholder meeting underway! https://t.co/VGtunh4quC"
+      },
+      "note": {
+        "zh": "股东大会开场时发帖。大会上 Denholm 称与 SpaceX 尚未达成协议，马斯克本人未在 X 或会上谈合并。",
+        "en": "Posted as the annual meeting began. At the meeting Denholm said no agreement with SpaceX had been reached; Musk did not discuss the merger on X or at the meeting."
+      }
+    },
     {
       "date": "2026-12-02T17:04:58.000Z",
       "url": "https://x.com/elonmusk/status/2128173593163182205",
