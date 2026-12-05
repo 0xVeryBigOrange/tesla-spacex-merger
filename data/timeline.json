@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-04",
-  "updated_at": "2026-12-04T09:30:00+08:00",
+  "as_of": "2026-12-05",
+  "updated_at": "2026-12-05T09:45:00+08:00",
   "items": [
+    {
+      "date": "2026-12-04",
+      "status": "confirmed",
+      "title": {
+        "zh": "股东大会后首个交易日：TSLA 跌 3.32%、SPCX 跌 4.85%",
+        "en": "First session after the annual meeting: TSLA falls 3.32%, SPCX 4.85%"
+      },
+      "summary": {
+        "zh": "Denholm「尚未达成协议、不能保证达成」的表态、特斯拉取消 AI4.5 芯片的报道，以及 WSJ 关于 OpenAI 收入低于预期的报道引发的 AI 股抛售，共同压低两只股票。TSLA 收 410.65 美元，SPCX 收 132.01 美元；纳指跌 2.37%。Morgan Stanley 将 TSLA 目标价从 410 美元上调至 440 美元，维持 Equal Weight。",
+        "en": "Denholm's \"no agreement yet, and we cannot guarantee that we will,\" a report that Tesla cancelled its AI4.5 chip, and an AI sell-off after a WSJ report that OpenAI's revenue missed expectations weighed on both stocks. TSLA closed at $410.65 and SPCX at $132.01; the Nasdaq fell 2.37%. Morgan Stanley raised its TSLA target from $410 to $440, keeping Equal Weight."
+      },
+      "source": "Investing.com; The Motley Fool; Yahoo Finance",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5067626"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "confirmed",
+      "title": {
+        "zh": "SpaceX 180 天 IPO 禁售期 12/8 到期，约 7.98 亿股可出售",
+        "en": "SpaceX's 180-day IPO lock-up ends 8 December, freeing about 798 million shares"
+      },
+      "summary": {
+        "zh": "StreetInsider 称部分投资者在禁售期结束前卖出，叠加合并不确定性压低 SPCX；分析师也提到 SpaceX 增发新股收购特斯拉的结构会稀释现有 SpaceX 股东。",
+        "en": "StreetInsider said some investors sold ahead of the lock-up expiry, adding to merger uncertainty in pushing SPCX lower; analysts also flagged that a structure in which SpaceX issues new shares to buy Tesla would dilute existing SpaceX holders."
+      },
+      "source": "StreetInsider",
+      "url": "https://www.streetinsider.com/Investing/SpaceX+stock+drops+on+merger+doubt+and+lockup+expiry/27438087.html"
+    },
     {
       "date": "2026-12-03",
       "status": "confirmed",

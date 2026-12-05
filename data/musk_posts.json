@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-04",
-  "updated_at": "2026-12-04T09:30:00+08:00",
+  "as_of": "2026-12-05",
+  "updated_at": "2026-12-05T09:45:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-04T07:12:18.000Z",
+      "url": "https://x.com/elonmusk/status/2128749218772697393",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @Tesla：我们在得州超级工厂的芯片厂将于 2027 年上半年调试设备，首颗测试芯片约在 6 月。量产仍目标 2028 年底。全面建成后，Terafab 将占地 1 亿平方英尺，成为地球上最大的建筑。2032 年后每月产能 100 万片晶圆。",
+        "en": "RT @Tesla: Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.\n\nVolume production still targeting late 2028.\n\nAt full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth.\n\nAfter 2032, it will produce 1 million wafers a month"
+      },
+      "note": {
+        "zh": "芯片自研是马斯克所说特斯拉与 SpaceX/AI 业务重叠的一部分；未提合并。",
+        "en": "In-house chips are part of the Tesla–SpaceX/AI overlap Musk has cited; the post does not mention the merger."
+      }
+    },
+    {
+      "date": "2026-12-04T04:38:03.000Z",
+      "url": "https://x.com/elonmusk/status/2128710400179093691",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @cb_doge：这是马斯克在特斯拉 2026 年度股东大会上的完整演讲（含章节：富足愿景、全民高收入、Cybercab、FSD V15、Optimus 约占 80% 收入、TerraFab 芯片等）。",
+        "en": "RT @cb_doge: Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today: (chapters include abundance vision, universal high income, Cybercabs, FSD V15, Optimus ~80% revenue, TerraFab for chips)"
+      },
+      "note": {
+        "zh": "演讲章节中没有合并议题，与 Denholm 会上「不接受合并提问」一致。",
+        "en": "The speech chapters contain no merger topic, consistent with merger questions not being taken at the meeting."
+      }
+    },
     {
       "date": "2026-12-04T00:55:48.000Z",
       "url": "https://x.com/elonmusk/status/2128654467323343233",
