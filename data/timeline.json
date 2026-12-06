@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-05",
-  "updated_at": "2026-12-05T09:45:00+08:00",
+  "as_of": "2026-12-06",
+  "updated_at": "2026-12-06T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-04",
+      "status": "confirmed",
+      "title": {
+        "zh": "特朗普公开称赞 SpaceX 与特斯拉 170 亿美元 Terafab 芯片项目",
+        "en": "President Trump praises SpaceX and Tesla's $17 billion Terafab chip project"
+      },
+      "summary": {
+        "zh": "特朗普在 12/4 的一场半导体工厂奠基活动讲话中说：「SpaceX 和特斯拉正投入 170 亿美元在得州建一座巨型半导体工厂。这就是埃隆。」马斯克 12/5 转发了这段视频。Terafab 是两家公司联合推进的项目，常被视为业务重叠和合并讨论的背景；讲话本身与合并协议无关。",
+        "en": "Speaking at a semiconductor plant groundbreaking on 4 December, Trump said: \"SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That's Elon.\" Musk reposted the clip on 5 December. Terafab is a joint project of the two companies and is often cited as background for their overlap and the merger talks; the remarks themselves have nothing to do with a merger agreement."
+      },
+      "source": "C-SPAN; X (@cb_doge, reposted by @elonmusk)",
+      "url": "https://x.com/cb_doge/status/2128954063098409459"
+    },
     {
       "date": "2026-12-04",
       "status": "confirmed",

@@ -1,11 +1,24 @@
 {
-  "as_of": "2026-12-05",
-  "updated_at": "2026-12-05T09:45:00+08:00",
+  "as_of": "2026-12-06",
+  "updated_at": "2026-12-06T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-05T01:38:59.000Z",
+      "url": "https://x.com/elonmusk/status/2129027725667222014",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @cb_doge：突发：特朗普总统刚刚称赞了 SpaceX 和特斯拉在得州的 170 亿美元 Terafab 项目。\n\n「SpaceX 和特斯拉正投入 170 亿美元在得州建一座巨型半导体工厂。这就是埃隆。\n\n现在投入美国的资金比以往任何时候都多……",
+        "en": "RT @cb_doge: BREAKING: President Trump just praised SpaceX and Tesla’s $17 billion Terafab project in Texas.\n\n“SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That's Elon.\n\nMore money is being invested in the United States right now than has ever"
+      },
+      "note": {
+        "zh": "Terafab 是特斯拉与 SpaceX 的联合项目，体现两家公司的业务捆绑；帖子没有提合并。",
+        "en": "Terafab is a joint Tesla–SpaceX project that shows how intertwined the two businesses are; the post does not mention the merger."
+      }
+    },
     {
       "date": "2026-12-04T07:12:18.000Z",
       "url": "https://x.com/elonmusk/status/2128749218772697393",
