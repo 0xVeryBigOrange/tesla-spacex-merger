@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-06",
-  "updated_at": "2026-12-06T09:30:00+08:00",
+  "as_of": "2026-12-07",
+  "updated_at": "2026-12-07T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-06",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克：首批 SpaceX 股票约一周内发放给儿童「特朗普账户」；他本人的禁售期到 2027 年 6 月",
+        "en": "Musk: first SpaceX shares to children's 'Trump Accounts' in about a week; his own lock-up runs to June 2027"
+      },
+      "summary": {
+        "zh": "马斯克在 X 引用「7 天内 300 万儿童领取 530A 特朗普账户」的帖子并写道：「记得领取孩子的账户！希望一周左右能发放第一批 SpaceX 股票。等我的禁售期明年 6 月到期后，我个人再送一股 SpaceX。」这说明他个人的 SPCX 股份不在 12/8 到期的 180 天禁售批次内。帖子没有提特斯拉合并。",
+        "en": "Quoting a post saying 3 million children had claimed 530A Trump Accounts in seven days, Musk wrote: \"Be sure to claim your child's account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year.\" That indicates his personal SPCX stake is not part of the 180-day batch unlocking on 8 December. The post does not mention the Tesla merger."
+      },
+      "source": "Elon Musk post on X",
+      "url": "https://x.com/elonmusk/status/2129706654359036267"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "rumor",
+      "title": {
+        "zh": "Gene Munster：股东大会对合并是「非事件」，预测市场仍给约 90% 概率",
+        "en": "Gene Munster: the annual meeting was a 'non-event' for the merger, but prediction markets still put it at about 90%"
+      },
+      "summary": {
+        "zh": "Deepwater 的 Gene Munster 在 X 称特斯拉股东大会「基本是非事件」，对 SpaceX 合并没说太多；据 Benzinga/Yahoo 报道，预测市场给「2027 年 6 月前宣布合并」约 90% 概率。这是分析师观点与市场押注，不是公司确认。",
+        "en": "Deepwater's Gene Munster said on X that Tesla's annual meeting was \"largely a non event\" with little said about the SpaceX merger; per Benzinga/Yahoo, prediction markets put roughly 90% odds on a merger announcement by June 2027. This is analyst opinion and market betting, not company confirmation."
+      },
+      "source": "Benzinga via Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html"
+    },
     {
       "date": "2026-12-04",
       "status": "confirmed",

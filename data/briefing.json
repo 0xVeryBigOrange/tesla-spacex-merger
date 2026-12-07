@@ -1,30 +1,38 @@
 {
-  "as_of": "2026-12-06",
-  "updated_at": "2026-12-06T09:30:00+08:00",
+  "as_of": "2026-12-07",
+  "updated_at": "2026-12-07T09:30:00+08:00",
   "headline": {
-    "zh": "周末无合并新进展：仍无协议、无换股比例；下周看 12/8 SpaceX 禁售期到期",
-    "en": "No merger news over the weekend: still no agreement or exchange ratio; next week's focus is SpaceX's 8 December lock-up expiry"
+    "zh": "合并仍无协议；马斯克称其个人 SPCX 禁售到明年 6 月，本周看 12/8 禁售期到期",
+    "en": "Still no merger agreement; Musk says his own SPCX lock-up runs to next June, as the 8 December unlock looms this week"
   },
   "summary": {
-    "zh": "截至 2026 年 12 月 6 日（亚洲/新加坡），特斯拉与 SpaceX 仍没有合并协议、换股比例或监管文件，过去 24 小时没有新的公司声明或独家报道。最新官方表态仍是 Denholm 12/3 的「在取得进展，但尚未达成协议，也不能保证达成」；CNBC「圣诞前宣布」的传闻未被证实或否认。美股周末休市，TSLA 最新收盘仍是 12/4（周五）的 410.65 美元（-3.32%），SPCX 132.01 美元。马斯克在 X 上仍未谈合并，但转发了特朗普称赞 SpaceX 与特斯拉 170 亿美元 Terafab 芯片项目的视频。下周关注：12/8（周二）SpaceX 约 7.98 亿股禁售期到期、12/8–9 美联储会议，以及可能的合并公告。",
-    "en": "As of 6 December 2026 (Asia/Singapore), Tesla and SpaceX still have no merger agreement, exchange ratio or regulatory filing, and the past 24 hours brought no new company statement or exclusive report. The latest official word remains Denholm's 3 December \"making progress, but we have not yet reached agreement, and we cannot guarantee that we will\"; CNBC's \"by Christmas\" report has been neither confirmed nor denied. US markets are closed for the weekend, so TSLA's latest close is still Friday 4 December's $410.65 (-3.32%), with SPCX at $132.01. Musk still did not discuss the merger on X, but he reposted a clip of President Trump praising SpaceX and Tesla's $17 billion Terafab chip project. Next week: the SpaceX lock-up on about 798 million shares ends on Tuesday 8 December, the Fed meets on 8–9 December, and a merger announcement remains possible."
+    "zh": "截至 2026 年 12 月 7 日（亚洲/新加坡），特斯拉与 SpaceX 仍没有合并协议、换股比例或监管文件，周末没有新的公司声明或独家报道。最新官方表态仍是 Denholm 12/3 的「在取得进展，但尚未达成协议，也不能保证达成」，CNBC「圣诞前宣布」的传闻未更新。Gene Munster 称股东大会对合并是「非事件」，但预测市场仍给 2027 年 6 月前宣布约 90% 概率。马斯克在 X 上未谈合并，但称首批 SpaceX 股票约一周内发放给儿童「特朗普账户」，并透露他本人的禁售期到明年 6 月。美股周末休市，TSLA 最新收盘仍为 12/4 的 410.65 美元（-3.32%），SPCX 132.01 美元。本周关注：12/8（周二）收盘后 SpaceX 最多约 7.976 亿股解禁、12/8–9 美联储会议、可能的合并公告。",
+    "en": "As of 7 December 2026 (Asia/Singapore), Tesla and SpaceX still have no merger agreement, exchange ratio or regulatory filing, and the weekend brought no new company statement or exclusive report. The latest official word remains Denholm's 3 December \"making progress, but we have not yet reached agreement, and we cannot guarantee that we will\"; CNBC's \"by Christmas\" report has not been updated. Gene Munster called the annual meeting a \"non-event\" for the merger, though prediction markets still put about 90% odds on an announcement by June 2027. Musk did not discuss the merger on X, but said the first SpaceX shares should go to children's Trump Accounts in about a week and that his own lock-up expires next June. US markets were closed for the weekend, so TSLA's latest close is still 4 December's $410.65 (-3.32%), with SPCX at $132.01. This week: up to about 797.6 million SpaceX shares unlock after Tuesday 8 December's close, the Fed meets on 8–9 December, and a merger announcement remains possible."
   },
   "points": [
     {
-      "zh": "状态（已确认）：仍无协议、无时间表、无换股比例；12/5–6 周末无新的公司声明或独家报道。最新官方表态仍是 Denholm 12/3 在股东大会上的「在取得进展，但尚未达成协议，也不能保证达成」。",
-      "en": "Status (confirmed): still no agreement, timetable or exchange ratio; no new company statement or exclusive report over 5–6 December. The latest official word remains Denholm's 3 December remark at the annual meeting: \"making progress, but we have not yet reached agreement, and we cannot guarantee that we will.\""
+      "zh": "状态（已确认）：仍无协议、无时间表、无换股比例；12/5–6 周末无新的公司声明或独家报道。最新官方表态仍是 Denholm 12/3 的「在取得进展，但尚未达成协议，也不能保证达成」。",
+      "en": "Status (confirmed): still no agreement, timetable or exchange ratio; no new company statement or exclusive report over the 5–6 December weekend. The latest official word remains Denholm's 3 December \"making progress, but we have not yet reached agreement, and we cannot guarantee that we will.\""
     },
     {
       "zh": "传闻（CNBC/Faber，12/3）：两家特别委员会「激烈谈判」，目标圣诞节前宣布；此前 WSJ 称结构为 SpaceX 全股票收购特斯拉、可能需约 20% 以上溢价。尚无新报道更新这一时间表。",
       "en": "Report (CNBC/Faber, 3 December): the committees are in \"heated negotiations\" aiming to announce by Christmas; the WSJ earlier described an all-stock deal with SpaceX acquiring Tesla, possibly at a premium of about 20% or more. No newer report has updated that timetable."
     },
     {
+      "zh": "市场押注（观点，非确认）：Gene Munster 称股东大会对合并是「非事件」，但预测市场给 2027 年 6 月前宣布合并约 90% 概率（Benzinga/Yahoo，12/5）。CleanTechnica 12/6 评论文章也认为合并「大概率很快到来」，属作者观点。",
+      "en": "Market betting (opinion, not confirmation): Gene Munster called the annual meeting a \"non-event\" for the merger, while prediction markets give about 90% odds of an announcement by June 2027 (Benzinga/Yahoo, 5 December). A CleanTechnica opinion piece on 6 December also argued a deal is \"likely coming soon\"."
+    },
+    {
+      "zh": "马斯克 X（12/6，已确认）：首批 SpaceX 股票「希望一周左右」发放给儿童特朗普账户；他本人的禁售期「明年 6 月」才到期，即他的 SPCX 不在 12/8 解禁批次中。未提合并。",
+      "en": "Musk on X (6 December, confirmed): the first SpaceX shares should reach children's Trump Accounts \"within a week or so\"; his own lock-up expires \"in June next year\", so his SPCX stake is not in the 8 December unlock. No mention of the merger."
+    },
+    {
       "zh": "市场反应（已确认）：12/4 TSLA -3.32%、SPCX -4.85%。Investing.com 归因于合并没有进展、AI4.5 芯片取消的报道和 AI 股抛售；Motley Fool 认为 SPCX 下跌更多受 OpenAI 收入报道影响。",
       "en": "Market reaction (confirmed): on 4 December TSLA fell 3.32% and SPCX 4.85%. Investing.com pointed to the lack of merger progress, the AI4.5 chip cancellation report and the AI sell-off; the Motley Fool argued SPCX's drop owed more to the OpenAI revenue report."
     },
     {
-      "zh": "SpaceX 禁售期：180 天 IPO 禁售期 12/8 到期，约 7.98 亿股上市前股份可出售（StreetInsider）。特斯拉持有 SpaceX 股权并按季度计入损益，SPCX 波动也会传导到 TSLA。",
-      "en": "SpaceX lock-up: the 180-day IPO lock-up expires on 8 December, making about 798 million pre-IPO shares eligible for sale (StreetInsider). Tesla holds SpaceX equity and books quarterly gains and losses on it, so SPCX swings feed into TSLA."
+      "zh": "SpaceX 禁售期：180 天 IPO 禁售期在 12/8（周二）收盘后到期，最多约 7.976 亿股（约 6%）可出售，12/9 为首个完整交易日；可出售不等于一定卖出（Motley Fool）。特斯拉持有 SpaceX 股权并按季度计入损益，SPCX 波动也会传导到 TSLA。",
+      "en": "SpaceX lock-up: the 180-day IPO lock-up ends after Tuesday 8 December's close, freeing up to about 797.6 million shares (about 6%), with 9 December the first full trading day; eligible does not mean sold (Motley Fool). Tesla holds SpaceX equity marked through quarterly results, so SPCX swings feed into TSLA."
     },
     {
       "zh": "换股比例：以 12/4 收盘价计 1 股 TSLA ≈ 3.11 股 SPCX（410.65 / 132.01），高于前一日的 3.06；按 20% 溢价约对应 3.73 股。",
@@ -39,12 +47,12 @@
       "en": "Musk on X (5 December): still no mention of the merger. He reposted a clip of President Trump praising \"SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas\" (Terafab); his other company-related posts were about SpaceX's Colossus compute sites and GPU rental prices."
     },
     {
-      "zh": "下周日程：12/8（周二）SpaceX 180 天禁售期到期，最多约 7.976 亿股可出售（约占总股本 5.9%，可出售不等于会卖出；马斯克本人股份锁定至 2027 年 6 月）；12/8–9 美联储会议；有报道称特斯拉 12/10 在迈阿密开放 Cybercab 公众乘坐。",
-      "en": "Next week: SpaceX's 180-day lock-up ends on Tuesday 8 December, making up to about 797.6 million shares eligible for sale (about 5.9% of the company; eligible does not mean sold, and Musk's own shares stay locked until June 2027); the Fed meets 8–9 December; reports say Tesla opens public Cybercab rides in Miami on 10 December."
+      "zh": "本周日程：12/8（周二）SpaceX 180 天禁售期到期，最多约 7.976 亿股可出售（约占总股本 5.9%，可出售不等于会卖出；马斯克本人股份锁定至 2027 年 6 月）；12/8–9 美联储会议；有报道称特斯拉 12/10 在迈阿密开放 Cybercab 公众乘坐。",
+      "en": "This week: SpaceX's 180-day lock-up ends on Tuesday 8 December, making up to about 797.6 million shares eligible for sale (about 5.9% of the company; eligible does not mean sold, and Musk's own shares stay locked until June 2027); the Fed meets 8–9 December; reports say Tesla opens public Cybercab rides in Miami on 10 December."
     }
   ],
   "tsla_analysis": {
-    "zh": "周末休市，以下仍是 12/4（周五）收盘后的最新数据，12/5–6 没有新的交易。\n\nTSLA 12/4 收 410.65 美元，较前收 424.76 美元跌 3.32%，盘中 408.35–424.50 美元；盘后约 405.32 美元（-1.30%）（Yahoo Finance）。SPCX 收 132.01 美元（-4.85%），盘中 130.69–137.68 美元，盘后约 130.75 美元。同日标普 500 跌 1.47%、纳指跌 2.37%，所以下跌一部分是大盘和 AI 板块拖累，不全是合并因素。比值升到约 3.11，仍明显低于 20% 溢价对应的约 3.73 股，市场仍未按溢价协议定价。\n\nOptionCharts（12/4 页面数据）：期权成交约 205 万张，为 30 日均值 172 万的约 120%，成交认沽/认购比 0.86（前一交易日 0.55），看跌需求明显上升；30 日隐含波动率 47.57%（前一交易日 44.38%），IV Rank 约 40，IV 百分位约 43，历史波动率 65.64%；未平仓约 575 万张，OI 认沽/认购比 0.80。IV 上升使卖出看跌的权利金变厚，但 12/8 SpaceX 禁售期到期、12/8–9 美联储会议和可能的圣诞前合并公告都是跳空风险，行权价要放在自己真心愿意接股的位置。以上为公开数据摘录，不是价格或波动率预测。",
-    "en": "Markets are closed for the weekend; the data below is still the latest after Friday 4 December's close, with no trading on 5–6 December.\n\nTSLA closed at $410.65 on 4 December, down 3.32% from $424.76, trading between $408.35 and $424.50; after hours it was about $405.32 (-1.30%) (Yahoo Finance). SPCX closed at $132.01 (-4.85%), range $130.69–137.68, about $130.75 after hours. The S&P 500 fell 1.47% and the Nasdaq 2.37% that day, so part of the drop reflects the market and the AI sector rather than the merger alone. The ratio rose to about 3.11, still well below the roughly 3.73 a 20% premium implies, so the market is not pricing a premium deal.\n\nOptionCharts (4 December page data): about 2.05 million contracts traded, roughly 120% of the 30-day average of 1.72 million, with a volume put/call ratio of 0.86 (0.55 the previous session), showing stronger put demand; 30-day implied volatility 47.57% (44.38% the previous session), IV Rank about 40, IV percentile about 43, historical volatility 65.64%; open interest about 5.75 million with an OI put/call ratio of 0.80. Higher IV fattens put premiums, but the 8 December SpaceX lock-up expiry, the 8–9 December Fed meeting and a possible pre-Christmas merger announcement are all gap risks, so strikes belong where you would genuinely be happy to own the shares. These are public data excerpts, not price or volatility forecasts."
+    "zh": "周末休市，以下仍是 12/4（周五）收盘后的最新数据，12/5–6 没有新的交易；12/7（周一）美股开盘后会更新。\n\nTSLA 12/4 收 410.65 美元，较前收 424.76 美元跌 3.32%，盘中 408.35–424.50 美元；盘后约 405.32 美元（-1.30%）（Yahoo Finance）。SPCX 收 132.01 美元（-4.85%），盘中 130.69–137.68 美元，盘后约 130.75 美元。同日标普 500 跌 1.47%、纳指跌 2.37%，所以下跌一部分是大盘和 AI 板块拖累，不全是合并因素。比值升到约 3.11，仍明显低于 20% 溢价对应的约 3.73 股，市场仍未按溢价协议定价。\n\nOptionCharts（12/4 页面数据）：期权成交约 205 万张，为 30 日均值 172 万的约 120%，成交认沽/认购比 0.86（前一交易日 0.55），看跌需求明显上升；30 日隐含波动率 47.57%（前一交易日 44.38%），IV Rank 约 40，IV 百分位约 43，历史波动率 65.64%；未平仓约 575 万张，OI 认沽/认购比 0.80。IV 上升使卖出看跌的权利金变厚，但 12/8 SpaceX 禁售期到期、12/8–9 美联储会议和可能的圣诞前合并公告都是跳空风险，行权价要放在自己真心愿意接股的位置。以上为公开数据摘录，不是价格或波动率预测。",
+    "en": "Markets are closed for the weekend; the data below is still the latest after Friday 4 December's close, with no trading on 5–6 December; it will refresh after Monday 7 December's US session.\n\nTSLA closed at $410.65 on 4 December, down 3.32% from $424.76, trading between $408.35 and $424.50; after hours it was about $405.32 (-1.30%) (Yahoo Finance). SPCX closed at $132.01 (-4.85%), range $130.69–137.68, about $130.75 after hours. The S&P 500 fell 1.47% and the Nasdaq 2.37% that day, so part of the drop reflects the market and the AI sector rather than the merger alone. The ratio rose to about 3.11, still well below the roughly 3.73 a 20% premium implies, so the market is not pricing a premium deal.\n\nOptionCharts (4 December page data): about 2.05 million contracts traded, roughly 120% of the 30-day average of 1.72 million, with a volume put/call ratio of 0.86 (0.55 the previous session), showing stronger put demand; 30-day implied volatility 47.57% (44.38% the previous session), IV Rank about 40, IV percentile about 43, historical volatility 65.64%; open interest about 5.75 million with an OI put/call ratio of 0.80. Higher IV fattens put premiums, but the 8 December SpaceX lock-up expiry, the 8–9 December Fed meeting and a possible pre-Christmas merger announcement are all gap risks, so strikes belong where you would genuinely be happy to own the shares. These are public data excerpts, not price or volatility forecasts."
   }
 }

@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-06",
-  "updated_at": "2026-12-06T09:30:00+08:00",
+  "as_of": "2026-12-07",
+  "updated_at": "2026-12-07T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-06T22:36:49.000Z",
+      "url": "https://x.com/elonmusk/status/2129706654359036267",
+      "kind": "post",
+      "text": {
+        "zh": "记得领取孩子的账户！希望一周左右能发放第一批 SpaceX 股票。等我的禁售期明年 6 月到期后，我个人再送一股 SpaceX。",
+        "en": "Be sure to claim your child’s account! Hoping to be able to distribute the first SpaceX shares within a week or so. Then another SpaceX share from me personally as soon as my lockup expires in June next year."
+      },
+      "note": {
+        "zh": "引用「7 天内 300 万儿童领取特朗普账户」的帖子。透露他个人 SPCX 禁售期到 2027 年 6 月；未提合并。",
+        "en": "Quotes a post on 3 million Trump Accounts claimed in 7 days. Reveals his personal SPCX lock-up runs to June 2027; no mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-06T07:37:36.000Z",
+      "url": "https://x.com/elonmusk/status/2129480359033405511",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @johnfederspiel：Terafab 正在加速",
+        "en": "RT @johnfederspiel: Terafab is accelerating"
+      },
+      "note": {
+        "zh": "Terafab 是特斯拉与 SpaceX 联合芯片项目；未提合并。",
+        "en": "Terafab is the joint Tesla–SpaceX chip project; no mention of the merger."
+      }
+    },
     {
       "date": "2026-12-05T01:38:59.000Z",
       "url": "https://x.com/elonmusk/status/2129027725667222014",
