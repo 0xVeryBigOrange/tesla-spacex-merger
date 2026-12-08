@@ -1,11 +1,24 @@
 {
-  "as_of": "2026-12-07",
-  "updated_at": "2026-12-07T09:30:00+08:00",
+  "as_of": "2026-12-08",
+  "updated_at": "2026-12-08T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-07T07:22:22.000Z",
+      "url": "https://x.com/elonmusk/status/2129838913657454698",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @cb_doge：马斯克：特斯拉市值现在约为上市时的 1000 倍。「如果你把钱投到 SpaceX 和特斯拉，我认为将来很值钱的概率非常高。到目前为止确实如此……我带特斯拉上市时，市值约 15 亿美元，现在是那时的 1000 倍。」",
+        "en": "RT @cb_doge: ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public.\n\n“If you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high. It certainly has been true thus far. … When I took Tesla public, market cap was about $1.5 billion. It’s now 1,000 times higher.”"
+      },
+      "note": {
+        "zh": "发于两家宣布终止合并谈判前约 5 小时。截至 12/8 上午（新加坡），马斯克未在 X 上评论终止合并。",
+        "en": "Posted about five hours before the two companies announced the end of merger talks. As of the morning of 8 December (Singapore), Musk had not commented on the termination on X."
+      }
+    },
     {
       "date": "2026-12-06T22:36:49.000Z",
       "url": "https://x.com/elonmusk/status/2129706654359036267",

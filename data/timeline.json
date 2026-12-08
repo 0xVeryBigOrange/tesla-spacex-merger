@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-07",
-  "updated_at": "2026-12-07T09:30:00+08:00",
+  "as_of": "2026-12-08",
+  "updated_at": "2026-12-08T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-07",
+      "status": "confirmed",
+      "title": {
+        "zh": "特斯拉与 SpaceX 正式终止合并谈判，双方解散特别委员会",
+        "en": "Tesla and SpaceX formally terminate merger talks and dissolve their special committees"
+      },
+      "summary": {
+        "zh": "特斯拉在 8-K 中称，两家特别委员会一直在谈判潜在业务合并的条款，但未能就条款达成一致，「包括估值在内」，因此终止讨论，特斯拉特别委员会解散、顾问聘用终止。SpaceX 同日在投资者关系网站称双方未能就「价格和其他条款」达成一致，其特别委员会停止评估并被解散，公司将继续执行独立战略。CNBC/Faber 消息人士称，谈判曾讨论 10%–30% 的溢价，但在此区间内谈不拢。",
+        "en": "In an 8-K, Tesla said the two special committees had been negotiating terms of a potential business combination but could not agree on terms \"including among other things, with respect to valuation\", so discussions were terminated, the Tesla special committee dissolved and its advisers' engagements ended. SpaceX said on its investor-relations site the same day that the parties could not agree on \"price and other terms\", that its special committee discontinued its evaluation and was dissolved, and that it will continue its stand-alone strategy. CNBC/Faber's sources said a 10%–30% premium had been discussed, but the sides could not agree within that range."
+      },
+      "source": "Tesla Form 8-K (SEC); SpaceX Investor Updates; CNBC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "confirmed",
+      "title": {
+        "zh": "TSLA 单日跌 10.36%，市值蒸发约 1680 亿美元创纪录；Baird 下调评级，JPMorgan 下调目标价",
+        "en": "TSLA falls 10.36% in a day, a record ~$168 billion wipeout; Baird downgrades, JPMorgan cuts its target"
+      },
+      "summary": {
+        "zh": "TSLA 收 368.12 美元（-10.36%），Yahoo Finance 估算市值蒸发约 1680 亿美元，为特斯拉史上最大单日市值损失，合并行情全部回吐；SPCX 收 128.20 美元（-2.89%）。Baird 从「跑赢大盘」下调至「中性」，目标价 475→375 美元；JPMorgan 目标价 430→380 美元。Dan Ives 称「意外」，认为特斯拉需 475 美元/股以上才谈得成，但将来仍可能重启。",
+        "en": "TSLA closed at $368.12 (-10.36%); Yahoo Finance estimates about $168 billion of value was erased, Tesla's largest one-day loss in dollars, wiping out the merger run-up. SPCX closed at $128.20 (-2.89%). Baird downgraded from Outperform to Neutral with a target cut from $475 to $375; JPMorgan cut its target from $430 to $380. Dan Ives called it a \"shocker\", saying Tesla needed to be valued above $475 a share for a deal, but that one could still happen later."
+      },
+      "source": "Yahoo Finance; Investing.com; CNBC",
+      "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+    },
     {
       "date": "2026-12-06",
       "status": "confirmed",
