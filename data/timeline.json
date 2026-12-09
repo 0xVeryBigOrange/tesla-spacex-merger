@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-08",
-  "updated_at": "2026-12-08T09:30:00+08:00",
+  "as_of": "2026-12-09",
+  "updated_at": "2026-12-09T09:45:00+08:00",
   "items": [
+    {
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克沉默约 14 小时后首次回应合并告吹：「那个叫 Elon 的家伙真难打交道 😂」",
+        "en": "Musk's first response after about 14 hours of silence on the collapsed deal: \"That Elon guy is really difficult to deal with 😂\""
+      },
+      "summary": {
+        "zh": "有网友调侃「应该让两家公司的 CEO 坐到一起把这事谈妥」，马斯克回复「那个叫 Elon 的家伙真难打交道 😂」。Business Insider 称这是他在终止公告约 14 小时后首次就此发声，没有透露会重启谈判。截至 12/9 上午（新加坡），两家公司在 EDGAR 上没有新的 8-K、13D 或委托书，也没有重组委员会的报道。",
+        "en": "When a user joked \"They should get the CEOs of both companies in the same room to hash this out\", Musk replied \"That Elon guy is really difficult to deal with 😂\". Business Insider said it was his first comment, about 14 hours after the termination was announced, and that it gave no indication talks would resume. As of the morning of 9 December (Singapore), neither company had filed a new 8-K, 13D or proxy on EDGAR, and there were no reports of re-formed committees."
+      },
+      "source": "Elon Musk on X; Business Insider",
+      "url": "https://x.com/elonmusk/status/2130122440768733588"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "title": {
+        "zh": "SPCX 反弹 5.40% 回到 IPO 价，最后一批 180 天禁售股收盘后解禁；BNP 将 TSLA 降至「跑输大盘」、目标 268 美元",
+        "en": "SPCX rebounds 5.40% to its IPO price as the last 180-day lock-up tranche is released after the close; BNP cuts TSLA to Underperform with a $268 target"
+      },
+      "summary": {
+        "zh": "SPCX 收 135.12 美元（+5.40%），Motley Fool 将上涨归因于不必再为特斯拉溢价被稀释，以及合并套利空头回补；摩根士丹利维持增持、目标价 300 美元。收盘后最多约 7.976 亿股（约 6%）禁售股可出售，马斯克本人锁定到 2027/6/12。TSLA 收 364.70 美元（-0.93%），BNP Paribas Exane 下调至「跑输大盘」，目标价 420→268 美元。预测市场：Polymarket 2027/6/30 前宣布合并约 26.5%。",
+        "en": "SPCX closed at $135.12 (+5.40%); Motley Fool attributed the move to the end of dilution fears from paying Tesla a premium and to short covering by merger-arbitrage traders. Morgan Stanley reiterated Overweight and a $300 target. After the close up to about 797.6 million shares (about 6%) became eligible for sale; Musk's own stake stays locked until 12 June 2027. TSLA closed at $364.70 (-0.93%) as BNP Paribas Exane downgraded it to Underperform and cut its target from $420 to $268. Prediction markets: Polymarket put a merger announcement by 30 June 2027 at about 26.5%."
+      },
+      "source": "The Motley Fool; Investing.com; TIKR; MarketWatch; DOXA (Polymarket)",
+      "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/"
+    },
     {
       "date": "2026-12-07",
       "status": "confirmed",
