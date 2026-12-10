@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-09",
-  "updated_at": "2026-12-09T09:45:00+08:00",
+  "as_of": "2026-12-10",
+  "updated_at": "2026-12-10T09:40:00+08:00",
   "items": [
+    {
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "zh": "SPCX 解禁首日涨 2.11%，BNP 首次覆盖给「卖出」/100 美元；TSLA 连跌第四天至 349.02 美元，Arete 首次覆盖「中性」/340 美元",
+        "en": "SPCX rises 2.11% on its first unlocked day as BNP initiates at Sell/$100; TSLA falls for a fourth day to $349.02 as Arete initiates at Neutral/$340"
+      },
+      "summary": {
+        "zh": "最后一批 180 天禁售股（最多约 7.976 亿股）解禁后的首个交易日，SPCX 收 137.98 美元（+2.11%），成交约 1.17 亿股，未出现明显抛售。BNP Paribas 的 Sam McHugh 首次覆盖 SpaceX 给「卖出」、目标价 100 美元。TSLA 收 349.02 美元（-4.30%），Arete 首次覆盖给「中性」、目标价 340 美元；美联储同日加息 25 个基点。TSLA/SPCX 比值降至约 2.53。EDGAR 上两家均无新的合并相关文件。",
+        "en": "On the first trading day after the last 180-day lock-up tranche (up to about 797.6 million shares) was released, SPCX closed at $137.98 (+2.11%) on about 117 million shares, with no obvious selling wave. BNP Paribas's Sam McHugh initiated SpaceX at Sell with a $100 target. TSLA closed at $349.02 (-4.30%) as Arete initiated at Neutral with a $340 target; the Fed raised rates by 25 basis points the same day. The TSLA/SPCX ratio fell to about 2.53. Neither company filed anything merger-related on EDGAR."
+      },
+      "source": "Benzinga; Barron's; MarketBeat; Yahoo Finance; SEC EDGAR",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63996797/spacex-stock-pops-whats-going-on"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "confirmed",
+      "title": {
+        "zh": "SpaceX CFO：两家无法在估值上弥合差距，「即使永远看不到这桩婚事」也会继续合作",
+        "en": "SpaceX CFO: the two couldn't bridge the valuation gap but will keep working together \"even if you never see a marriage\""
+      },
+      "summary": {
+        "zh": "CFO Bret Johnsen 在富国银行 TMT 峰会（美西时间 12/8）上首次公开谈合并告吹：两家「无法在估值上弥合差距」；他预计双方会在 Cybercab 上的 Starlink、数据中心用的 Megapack、Terafab 等方面继续商业合作。他还说 SpaceX 预计 2026 年底约有 3GW 算力，2027 年有望再增加 10GW。没有暗示会重启谈判。",
+        "en": "At Wells Fargo's TMT Summit (8 December, US Pacific), CFO Bret Johnsen made SpaceX management's first public comments on the collapse: the two companies \"couldn't bridge the gap related to valuation\". He expects them to keep working together commercially on Starlink in Cybercabs, Megapacks at data centers and Terafab. He also said SpaceX expects about 3 GW of compute by the end of 2026 and sees a path to adding 10 GW in 2027. He gave no hint of renewed talks."
+      },
+      "source": "Business Insider; InsiderFinance; Wells Fargo TMT Summit",
+      "url": "https://www.businessinsider.com/spacex-cfo-tesla-relationship-merger-relationship-2026-12"
+    },
     {
       "date": "2026-12-08",
       "status": "confirmed",
