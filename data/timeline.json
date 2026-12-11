@@ -1,7 +1,49 @@
 {
-  "as_of": "2026-12-10",
-  "updated_at": "2026-12-10T09:40:00+08:00",
+  "as_of": "2026-12-11",
+  "updated_at": "2026-12-11T09:50:00+08:00",
   "items": [
+    {
+      "date": "2026-12-10",
+      "status": "confirmed",
+      "title": {
+        "zh": "CPI 日美股大跌，TSLA 仅跌 0.33% 收 347.87 美元（连跌五天），SPCX 逆势涨 0.90% 收 139.22 美元；比值降至 2.50",
+        "en": "On a CPI-day sell-off, TSLA slips only 0.33% to $347.87 (fifth straight decline) and SPCX rises 0.90% to $139.22; ratio falls to 2.50"
+      },
+      "summary": {
+        "zh": "11 月 CPI 公布后 SPY 跌约 2.9%、QQQ 跌约 3.2%。TSLA 盘中一度涨到 362.45 美元（StoneX 重申买入/475 美元），最终收 347.87 美元；SPCX 受亚利桑那数据中心用地获批带动收 139.22 美元，解禁后第二个交易日仍在 135 美元 IPO 价上方，盘后跌约 2%。Jefferies 维持 SPCX 买入/210 美元。仍无合并重启信号。",
+        "en": "After the November CPI report, SPY fell about 2.9% and QQQ about 3.2%. TSLA traded as high as $362.45 (StoneX reiterated Buy/$475) before closing at $347.87; SPCX, helped by the Arizona data-center land approval, closed at $139.22, still above its $135 IPO price on the second session after the lock-up, and fell about 2% after hours. Jefferies kept SPCX at Buy/$210. Still no sign of a merger restart."
+      },
+      "source": "Yahoo Finance; StockAnalysis; GuruFocus; Unusual Whales",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克回应「SPCX 算力定价、为自己站台」的质疑：「我只是在陈述事实」；仍未谈合并",
+        "en": "Musk answers claims he is \"talking his book\" on SPCX compute pricing: \"I am just stating facts\"; still silent on the merger"
+      },
+      "summary": {
+        "zh": "有投资者称 SPCX 算力约 5000 万美元/MW/年、远高于新云厂商，马斯克唱衰新云是在为自己站台。马斯克回复称只是陈述事实，并说连投资级、现金流充裕的公司举债都难。这是告吹后他与 SPCX 估值相关的少数表态之一，没有涉及合并。",
+        "en": "An investor argued that SPCX charges about $50M per MW a year for compute, far above neoclouds, and that Musk's criticism of neoclouds is talking his book. Musk replied that he is just stating facts and that even investment-grade companies with strong cash flow find debt hard. One of his few SPCX-valuation comments since the collapse; it does not touch the merger."
+      },
+      "source": "X (@elonmusk)",
+      "url": "https://x.com/elonmusk/status/2131089889752236379"
+    },
+    {
+      "date": "2026-12-09",
+      "status": "confirmed",
+      "title": {
+        "zh": "亚利桑那科奇斯县委员会批准 SpaceX 约 500 亿美元、6GW「Colossus 3」数据中心用地",
+        "en": "Cochise County, Arizona commission approves land use for SpaceX's roughly $50 billion, 6 GW \"Colossus 3\" data center"
+      },
+      "summary": {
+        "zh": "当地时间 12/9 晚，规划与分区委员会通过动议；项目仍需县监事会和亚利桑那州公司委员会批准电力设施。马斯克转发了这条消息；SPCX 12/10 盘前走高。富国银行重申增持，称 CFO 确认 2027 年新增 10GW 算力。",
+        "en": "The Planning and Zoning Commission passed the motion on the evening of 9 December local time; the project still needs the county Board of Supervisors and the Arizona Corporation Commission for power infrastructure. Musk reposted the news, and SPCX rose pre-market on 10 December. Wells Fargo reiterated Overweight, saying the CFO confirmed 10 GW of new compute in 2027."
+      },
+      "source": "Invezz; Sawyer Merritt on X",
+      "url": "https://invezz.com/news/2026/12/10/spacex-stock-edges-up-in-premarket-after-positive-update-on-50b-arizona-data-center/"
+    },
     {
       "date": "2026-12-09",
       "status": "confirmed",

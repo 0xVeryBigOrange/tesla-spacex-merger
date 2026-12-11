@@ -1,11 +1,50 @@
 {
-  "as_of": "2026-12-10",
-  "updated_at": "2026-12-10T09:40:00+08:00",
+  "as_of": "2026-12-11",
+  "updated_at": "2026-12-11T09:50:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-10T18:15:36.000Z",
+      "url": "https://x.com/elonmusk/status/2131090469837001158",
+      "kind": "repost",
+      "text": {
+        "zh": "（转发 @cb_doge）《纽约时报》称 SpaceXSI 的 Colossus 数据中心污染孟菲斯，这完全不实。它引用的研究是用卫星做的，而卫星无法直接探测发电厂的排放。实际情况完全不同：\n• 孟菲斯大学研究：自 2024 年 9 月 1 日涡轮机启用以来，附近社区空气质量没有明显恶化\n• 同一研究：Colossus 1 周边地表温度没有明显上升\n• 当地空气质量持续达到或优于 EPA 标准\n• 谢尔比县卫生官员：SpaceXSI 连该县前 20 大空气污染源都排不上\n别轻信媒体的一切。",
+        "en": "RT @cb_doge: The NYT story claiming SpaceXSI's Colossus data center is polluting Memphis is absolutely false.\n\nThe study it cites was done by satellite, and satellites can't directly detect a power plant's emissions.\n\nThe reality is completely different:\n\n• University of Memphis study: no significant deterioration in air quality in nearby neighborhoods since the turbines started on Sept 1, 2024\n\n• Same study: no significant increase in surface temperature around Colossus 1\n\n• Local air quality continues to meet or exceed EPA standards\n\n• Shelby County health officials: SpaceXSI isn't even in the top 20 sources of air pollution in the county\n\nDon't believe everything you read in the media."
+      },
+      "note": {
+        "zh": "与 SpaceX 算力业务（SPCX 收入的重要来源）相关的舆论回击，不涉及合并。帖中数据是 @cb_doge 的说法，未经核实。",
+        "en": "A pushback on coverage of SpaceX's compute business (a major SPCX revenue source); not about the merger. The figures are @cb_doge's claims and have not been verified."
+      }
+    },
+    {
+      "date": "2026-12-10T18:13:18.000Z",
+      "url": "https://x.com/elonmusk/status/2131089889752236379",
+      "kind": "reply",
+      "text": {
+        "zh": "我只是在陈述事实，老兄。\n\n说实话，我也希望他们能借到债，但如果连有其他业务高现金流、又是投资级的公司举债都难，那两样都没有的公司又该怎么办？",
+        "en": "@KampnerSam I am just stating facts, dude. \n\nFrankly, I wish they could raise debt, but if obtaining debt is difficult even for companies with high cash flow from other lines of business and who are investment grade, then how are those companies with neither supposed to do it?"
+      },
+      "note": {
+        "zh": "回复 @KampnerSam：对方称 SPCX 算力约 5000 万美元/MW/年、新云厂商约 2000–2500 万美元，Anthropic 可提前 90 天解约，马斯克唱衰新云是在「为自己站台」。马斯克没有回应定价数字，也没有谈合并。",
+        "en": "Reply to @KampnerSam, who said SPCX charges an estimated $50M per MW a year versus $20–25M at neoclouds, that Anthropic can exit on 90 days' notice, and that Musk's criticism of neoclouds is \"talking his book\". Musk did not address the pricing figures and did not mention the merger."
+      }
+    },
+    {
+      "date": "2026-12-10T07:48:40.000Z",
+      "url": "https://x.com/elonmusk/status/2130932695723311325",
+      "kind": "repost",
+      "text": {
+        "zh": "（转发 @SawyerMerritt）突发：亚利桑那州科奇斯县规划与分区委员会刚刚投票批准 @SpaceX 拟建的 500 多亿美元、6GW 数据中心。这将成为全球最大的 AI 算力设施：6GW 算力、9 栋超算楼、SpaceX 出资 36 亿美元升级电网、24GWh 储能、5500 个建筑岗位、1000 个长期岗位……SpaceX 仍需取得其他许可和监管批准才能动工，目标 2027 年开始一期建设。",
+        "en": "RT @SawyerMerritt: BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX's proposed $50+ billion, 6 GW data center in Arizona.\n\nThis marks a major milestone for what would become the largest AI compute facility in the world:\n\n• 6 GW of compute infrastructure\n• 9 supercomputing buildings\n• $3.6B in grid upgrades funded by SpaceX at no cost to cooperative members.\n• 24 GWh of battery storage to improve grid stability and reliability.\n...\n\nSpaceX still needs to secure additional permits and regulatory approvals before construction can begin, but the company is targeting 2027 to begin Phase 1 construction and tonight's approval is the first big hurdle  to starting that."
+      },
+      "note": {
+        "zh": "SpaceX 算力扩张的里程碑，推动 SPCX 12/10 逆势上涨；英文为节选。不涉及合并。",
+        "en": "A milestone for SpaceX's compute build-out that helped SPCX rise on 10 December; the English text is an excerpt. Not about the merger."
+      }
+    },
     {
       "date": "2026-12-09T02:06:15.000Z",
       "url": "https://x.com/elonmusk/status/2130484137098448946",
