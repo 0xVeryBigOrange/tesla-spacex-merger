@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-11",
-  "updated_at": "2026-12-11T09:50:00+08:00",
+  "as_of": "2026-12-12",
+  "updated_at": "2026-12-12T09:40:00+08:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "status": "confirmed",
+      "title": {
+        "zh": "CFRA 将 SpaceX（SPCX）由持有上调为买入，目标 175 美元；SPCX 放量涨 3.98%",
+        "en": "CFRA upgrades SpaceX (SPCX) from Hold to Buy with a $175 target; SPCX rises 3.98% on heavy volume"
+      },
+      "summary": {
+        "zh": "SPCX 12/11 收 144.76 美元，成交约 2.2 亿股，比日均高约 115%。MarketBeat 将上涨归因于 CFRA 上调评级，并提到部分评论认为合并告吹避免了对 SpaceX 股东的稀释。解禁后三个交易日累计涨约 7%。",
+        "en": "SPCX closed at $144.76 on 11 December on about 220 million shares, roughly 115% above average. MarketBeat attributed the rise to CFRA's upgrade and noted commentary that the failed merger spared SpaceX holders dilution. It is up about 7% over the three sessions since the lock-up ended."
+      },
+      "source": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/price-spacex-nasdaq-spcx-stock-jumps-4-heres-what-happened-2026-12-11/"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "confirmed",
+      "title": {
+        "zh": "富国银行首次覆盖特斯拉：持平评级，目标价 345 美元",
+        "en": "Wells Fargo initiates Tesla at Equal-Weight with a $345 target"
+      },
+      "summary": {
+        "zh": "富国银行分析师 Ken Gawrelski 首次覆盖 TSLA，给出持平评级和 345 美元目标价，与现价接近。TSLA 当日收 349.17 美元（+0.37%），结束五连跌。",
+        "en": "Wells Fargo analyst Ken Gawrelski initiated TSLA at Equal-Weight with a $345 target, close to the current price. TSLA closed at $349.17 (+0.37%) that day, ending a five-day losing streak."
+      },
+      "source": "GuruFocus",
+      "url": "https://www.gurufocus.com/news/9252699/tsla-initiated-by-wells-fargo-at-equalweight-345-target"
+    },
     {
       "date": "2026-12-10",
       "status": "confirmed",
