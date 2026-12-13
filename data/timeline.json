@@ -1,7 +1,49 @@
 {
-  "as_of": "2026-12-12",
-  "updated_at": "2026-12-12T09:40:00+08:00",
+  "as_of": "2026-12-13",
+  "updated_at": "2026-12-13T09:50:00+08:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克称《纽约邮报》「他为特斯拉要高溢价」的报道是「假新闻」",
+        "en": "Musk calls New York Post report that he sought a big Tesla premium \"fake news\""
+      },
+      "summary": {
+        "zh": "马斯克在一条转述 Gasparino 专栏的帖子下回复「Fake news」（美东 12/11，新加坡 12/12 02:05），没有说明否认哪一部分。这是合并告吹后他第二次公开回应合并，仍没有提重启。",
+        "en": "Musk replied \"Fake news\" under a post quoting Gasparino's column (11 December ET, 02:05 on 12 December Singapore), without saying which part he disputed. It is his second public comment on the merger since it collapsed, and he still said nothing about restarting."
+      },
+      "source": "X (@elonmusk); Teslarati; EVXL",
+      "url": "https://x.com/elonmusk/status/2131450210367017159"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "rumor",
+      "title": {
+        "zh": "《纽约邮报》：大股东称马斯克想给特斯拉高溢价、给 SpaceX 折价，传闻溢价约 15%",
+        "en": "New York Post: a large holder says Musk wanted a big Tesla premium and a SpaceX discount; whisper premium about 15%"
+      },
+      "summary": {
+        "zh": "Charles Gasparino 的 On The Money 专栏援引一位同时持有两家公司股票的匿名大股东：「Elon 想给特斯拉高溢价、给 SpaceX 折价！」专栏称 SpaceX 特别委员会因稀释不满，传闻溢价约 15%。消息来源匿名，公司未证实，马斯克称其为假新闻。",
+        "en": "Charles Gasparino's On The Money column quoted an unnamed large shareholder in both companies: \"Elon wanted a large premium for Tesla and a discount for SpaceX!\" It said SpaceX's special committee balked over dilution and put the whisper premium at about 15%. The sources are unnamed, the companies have not confirmed it, and Musk called it fake news."
+      },
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "confirmed",
+      "title": {
+        "zh": "周线收官：TSLA 全周跌约 15% 收 349.17 美元，SPCX 全周涨约 9.7% 收 144.76 美元",
+        "en": "Week ends: TSLA down about 15% at $349.17, SPCX up about 9.7% at $144.76"
+      },
+      "summary": {
+        "zh": "合并告吹当周，TSLA 从 12/4 的 410.65 美元跌到 349.17 美元，是 7 月下旬以来最差的一周；SPCX 从 132.01 美元涨到 144.76 美元，解禁后未见集中抛售。TSLA/SPCX 比值从 3.11 降到 2.41。",
+        "en": "In the week the deal collapsed, TSLA fell from $410.65 on 4 December to $349.17, its worst week since late July; SPCX rose from $132.01 to $144.76 with no concentrated selling after the lock-up. The TSLA/SPCX ratio fell from 3.11 to 2.41."
+      },
+      "source": "Yahoo Finance; Street Journal; AInvest",
+      "url": "https://www.ainvest.com/news/spacexs-102-billion-unlock-was-not-a-sale-2612/"
+    },
     {
       "date": "2026-12-11",
       "status": "confirmed",
