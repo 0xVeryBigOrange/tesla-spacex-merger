@@ -1,11 +1,63 @@
 {
-  "as_of": "2026-12-13",
-  "updated_at": "2026-12-13T09:50:00+08:00",
+  "as_of": "2026-12-14",
+  "updated_at": "2026-12-14T09:40:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-14T00:58:38.000Z",
+      "url": "https://x.com/elonmusk/status/2132279060260642980",
+      "kind": "post",
+      "text": {
+        "zh": "Cybercab V1 只是对每英里全成本的极致优化。所有搭载 AI4 生产的车都能成为 Robotaxi。",
+        "en": "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi."
+      },
+      "note": {
+        "zh": "引用一条称 Robotaxi 规模化「显然会发生」的帖子。与特斯拉独立估值的核心（Robotaxi）有关，没有提合并。",
+        "en": "Quoting a post saying Robotaxi scale is \"obviously going to happen.\" Relevant to the core of Tesla's standalone valuation (Robotaxi); no mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-14T00:04:54.000Z",
+      "url": "https://x.com/elonmusk/status/2132265538122297585",
+      "kind": "post",
+      "text": {
+        "zh": "星舰的 Super Heavy 助推器已抵达卡纳维拉尔角",
+        "en": "Starship’s Super Heavy booster has arrived at the Cape"
+      },
+      "note": {
+        "zh": "引用 SpaceX 关于首枚用于佛州发射的 Super Heavy 助推器运抵肯尼迪航天中心的帖子。与 SPCX 业务有关，没有提合并。",
+        "en": "Quoting SpaceX's post on the first Super Heavy booster for a Florida launch arriving at Kennedy Space Center. Relevant to SPCX's business; no mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-13T21:20:40.000Z",
+      "url": "https://x.com/elonmusk/status/2132224206087577651",
+      "kind": "post",
+      "text": {
+        "zh": "特斯拉造的车很棒",
+        "en": "Tesla makes great cars"
+      },
+      "note": {
+        "zh": "引用一条称特斯拉在《消费者报告》2027 车主满意度排名第一（86% 车主愿意再买）的帖子，发在迈阿密 Cybercab 车祸报道发酵之后。没有提合并。",
+        "en": "Quoting a post saying Tesla ranks first in Consumer Reports' 2027 owner satisfaction (86% would buy again), posted as coverage of the Miami Cybercab crash spread. No mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-13T21:15:24.000Z",
+      "url": "https://x.com/elonmusk/status/2132222880838561898",
+      "kind": "post",
+      "text": {
+        "zh": "又一条假新闻",
+        "en": "More fake news"
+      },
+      "note": {
+        "zh": "引用 Katie Miller 引用的 NBC6 迈阿密 Cybercab 车祸帖子（NBC6 原帖目前无法读取）。警方称是皮卡违规左转撞上 Cybercab，NBC6 后来改了标题。这条针对的是车祸报道，不是合并；与 12/11 他回复《纽约邮报》合并专栏的「Fake news」是两回事。",
+        "en": "Quoting Katie Miller's quote of an NBC6 post about the Miami Cybercab crash (the NBC6 post can no longer be read). Police said a pickup making an improper left turn hit the Cybercab, and NBC6 later changed its headline. This is about crash coverage, not the merger, and is separate from his 11 December \"Fake news\" reply about the New York Post merger column."
+      }
+    },
     {
       "date": "2026-12-12T18:21:22.000Z",
       "url": "https://x.com/elonmusk/status/2131816697417924914",

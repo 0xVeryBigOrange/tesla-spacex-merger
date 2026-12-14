@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-13",
-  "updated_at": "2026-12-13T09:50:00+08:00",
+  "as_of": "2026-12-14",
+  "updated_at": "2026-12-14T09:40:00+08:00",
   "items": [
+    {
+      "date": "2026-12-13",
+      "status": "confirmed",
+      "title": {
+        "zh": "合并告吹后首个周末结束：EDGAR 无新文件、两家公司无新声明，Kalshi「2028 年前」约 62%",
+        "en": "First weekend after the collapse ends: no new EDGAR filings or company statements; Kalshi \"before 2028\" about 62%"
+      },
+      "summary": {
+        "zh": "12/12–12/13 周末，特斯拉和 SpaceX 都没有提交新的 8-K、13D 或委托书，也没有新声明或恢复接触的报道。马斯克周末约 57 条 X 帖子没有提合并；他周日的「More fake news」针对的是迈阿密 Cybercab 车祸报道（警方称违规左转的皮卡司机被罚），不是合并。Kalshi View 12/13 17:12 UTC 快照：「2028 年前」62%、「2027/5/1 前」38%。Motley Fool 作者预测谈判会在 2027/6/12 马斯克 SpaceX 股份解禁后重启（观点）。",
+        "en": "Over the 12-13 December weekend neither Tesla nor SpaceX filed a new 8-K, 13D or proxy, issued a new statement or was reported to have resumed contact. None of Musk's roughly 57 weekend posts on X mentioned the merger; his Sunday \"More fake news\" was about coverage of a Miami Cybercab crash (police said the pickup driver who turned improperly was cited), not the merger. A Kalshi View snapshot at 17:12 UTC on 13 December showed \"before 2028\" at 62% and \"before 1 May 2027\" at 38%. A Motley Fool writer predicted talks would restart after Musk's SpaceX lock-up ends on 12 June 2027 (opinion)."
+      },
+      "source": "SEC EDGAR; X (@elonmusk); Kalshi View; NBC 6 South Florida; The Motley Fool",
+      "url": "https://kalshiview.com/markets/when-will-tesla-and-spacex-merge/"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "confirmed",
+      "title": {
+        "zh": "迈阿密 Cybercab 被违规左转皮卡撞上，马斯克称报道「More fake news」",
+        "en": "Miami Cybercab hit by a pickup making an improper left turn; Musk calls coverage \"More fake news\""
+      },
+      "summary": {
+        "zh": "迈阿密警方称，一辆 Cybercab 在正确车道左转时，被违规左转的白色皮卡撞上，皮卡司机被开罚单，无人受伤。这是 Cybercab 12/10 在迈阿密开放载客以来首起报告的事故。NBC6 后来修改了标题。马斯克引用相关帖子写「More fake news」。与合并无直接关系，但涉及特斯拉独立估值所依赖的 Robotaxi 业务。",
+        "en": "Miami police said a Cybercab turning left from the correct lane was hit by a white pickup making an improper left turn; the pickup driver was cited and nobody was hurt. It is the first reported crash since Cybercab rides opened in Miami on 10 December. NBC6 later changed its headline. Musk quoted a related post with \"More fake news.\" Not directly about the merger, but it touches the Robotaxi business that Tesla's standalone valuation leans on."
+      },
+      "source": "NBC 6 South Florida; WSVN; CBS12; X (@elonmusk)",
+      "url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/"
+    },
     {
       "date": "2026-12-11",
       "status": "confirmed",
