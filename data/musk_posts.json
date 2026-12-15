@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-14",
-  "updated_at": "2026-12-14T09:40:00+08:00",
+  "as_of": "2026-12-15",
+  "updated_at": "2026-12-15T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-14T18:31:49.000Z",
+      "url": "https://x.com/elonmusk/status/2132544101979664398",
+      "kind": "post",
+      "text": {
+        "zh": "这里面还混着老款 Model S/X。特斯拉现在的维修成本已经低得多了。",
+        "en": "This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower."
+      },
+      "note": {
+        "zh": "引用一条关于特斯拉维修成本的帖子。与特斯拉独立业务有关，没有提合并。",
+        "en": "Quoting a post about Tesla maintenance costs. About Tesla's standalone business; no mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-14T15:51:59.000Z",
+      "url": "https://x.com/elonmusk/status/2132503881372356832",
+      "kind": "post",
+      "text": {
+        "zh": "这就是 SpaceX 不得不去营救宇航员的原因",
+        "en": "This is why SpaceX had to rescue the astronauts"
+      },
+      "note": {
+        "zh": "附带链接的 SpaceX 相关帖子，没有提合并或特斯拉。",
+        "en": "A SpaceX-related post with a link; no mention of the merger or Tesla."
+      }
+    },
     {
       "date": "2026-12-14T00:58:38.000Z",
       "url": "https://x.com/elonmusk/status/2132279060260642980",
@@ -85,19 +111,6 @@
       }
     },
     {
-      "date": "2026-12-11T18:05:05.000Z",
-      "url": "https://x.com/elonmusk/status/2131450210367017159",
-      "kind": "reply",
-      "text": {
-        "zh": "@ryanwang 假新闻",
-        "en": "@ryanwang Fake news"
-      },
-      "note": {
-        "zh": "回复一条转述《纽约邮报》Gasparino 专栏的帖子，专栏称「Elon 想给特斯拉高溢价、给 SpaceX 折价」。被回复的原帖目前无法读取。马斯克没有说明否认哪一部分。",
-        "en": "A reply to a post quoting Gasparino's New York Post column, which said \"Elon wanted a large premium for Tesla and a discount for SpaceX.\" The original post can no longer be read. Musk did not say which part he disputed."
-      }
-    },
-    {
       "date": "2026-12-11T21:11:18.000Z",
       "url": "https://x.com/elonmusk/status/2131497072415199668",
       "kind": "reply",
@@ -108,6 +121,19 @@
       "note": {
         "zh": "回复一条质疑 SPCX 牛市逻辑的帖子：对方称要从 2027 年约 1000 亿美元收入做到 2033 年 3.5 万亿，需要连续六年约 80% 的年增长。马斯克暗示增长会更快。没有提合并。",
         "en": "A reply to a post doubting the SPCX bull case, which said getting from about $100 billion of revenue in 2027 to $3.5 trillion in 2033 needs about 80% annual growth for six years. Musk implied growth would be faster. He did not mention the merger."
+      }
+    },
+    {
+      "date": "2026-12-11T18:05:05.000Z",
+      "url": "https://x.com/elonmusk/status/2131450210367017159",
+      "kind": "reply",
+      "text": {
+        "zh": "@ryanwang 假新闻",
+        "en": "@ryanwang Fake news"
+      },
+      "note": {
+        "zh": "回复一条转述《纽约邮报》Gasparino 专栏的帖子，专栏称「Elon 想给特斯拉高溢价、给 SpaceX 折价」。被回复的原帖目前无法读取。马斯克没有说明否认哪一部分。",
+        "en": "A reply to a post quoting Gasparino's New York Post column, which said \"Elon wanted a large premium for Tesla and a discount for SpaceX.\" The original post can no longer be read. Musk did not say which part he disputed."
       }
     },
     {

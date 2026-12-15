@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-14",
-  "updated_at": "2026-12-14T09:40:00+08:00",
+  "as_of": "2026-12-15",
+  "updated_at": "2026-12-15T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-14",
+      "status": "confirmed",
+      "title": {
+        "zh": "合并告吹后第五个交易日：无重启信号，TSLA 因中国 FSD 订阅报道反弹 3.84%，Stifel 目标降至 426",
+        "en": "Fifth session after the collapse: no restart signal; TSLA rebounds 3.84% on China FSD subscription reports, Stifel cuts target to $426"
+      },
+      "summary": {
+        "zh": "12/14 特斯拉和 SpaceX 都没有提交与合并相关的 8-K、13D 或委托书，也没有新声明；特斯拉只多了两份高管 Form 144 例行减持通知（朱晓彤 19,970 股、Magical Blake Global Limited 13,000 股）。马斯克当天约 55 条 X 帖子没提合并。TSLA 收 362.57 美元（+3.84%），起因是中国出现在特斯拉官网 FSD 订阅地区列表的报道（未经官方确认）；Stifel 维持买入、目标 491→426。SPCX 收 146.95 美元（+1.51%），TSLA/SPCX 约 2.47。Kalshi「2028 年前」约 59%。",
+        "en": "On 14 December neither Tesla nor SpaceX filed a merger-related 8-K, 13D or proxy or issued a new statement; Tesla's only new filings were two routine officer Form 144 sale notices (Xiaotong Zhu, 19,970 shares; Magical Blake Global Limited, 13,000 shares). None of Musk's roughly 55 posts on X that day mentioned the merger. TSLA closed at $362.57 (+3.84%) after reports that China appeared on the FSD subscription region list on Tesla's global website (not officially confirmed); Stifel kept Buy and cut its target from $491 to $426. SPCX closed at $146.95 (+1.51%); TSLA/SPCX about 2.47. Kalshi \"before 2028\" about 59%."
+      },
+      "source": "SEC EDGAR; Stock Titan; Unusual Whales; EV (eletric-vehicles.com); Yahoo Finance; Kalshi View",
+      "url": "https://unusualwhales.com/news/why-is-tesla-stock-up-china-fsd-supervised-subscription-2026-12-14"
+    },
     {
       "date": "2026-12-13",
       "status": "confirmed",
