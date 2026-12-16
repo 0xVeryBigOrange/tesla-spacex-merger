@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-15",
-  "updated_at": "2026-12-15T09:30:00+08:00",
+  "as_of": "2026-12-16",
+  "updated_at": "2026-12-16T09:20:00+08:00",
   "items": [
+    {
+      "date": "2026-12-15",
+      "status": "confirmed",
+      "title": {
+        "zh": "欧盟表决通过特斯拉「辅助驾驶」（原 FSD）全欧授权；合并仍无重启迹象",
+        "en": "EU votes to approve Tesla's Assisted Driving (formerly FSD) EU-wide; still no sign of a merger restart"
+      },
+      "summary": {
+        "zh": "欧盟 TCMV 以合格多数表决同意荷兰 RDW 将特斯拉辅助驾驶授权扩展至全欧，欧委会称 1 月正式通过决定后可部署。TSLA 收 366.65 美元（+1.12%），SPCX 收 149.25 美元（+1.56%）。EDGAR 无合并相关新文件，马斯克未提合并。CNBC 报道再次提到两家公司本月初已终止合并谈判。",
+        "en": "The EU TCMV voted by qualified majority to let the Dutch RDW extend Tesla's Assisted Driving approval EU-wide; the Commission says deployment can follow its formal decision in January. TSLA closed at $366.65 (+1.12%), SPCX at $149.25 (+1.56%). No merger-related EDGAR filings, and Musk did not mention the merger. CNBC's report again noted the companies terminated merger talks earlier this month."
+      },
+      "source": "CNBC; Electrek; SEC EDGAR",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+    },
     {
       "date": "2026-12-14",
       "status": "confirmed",

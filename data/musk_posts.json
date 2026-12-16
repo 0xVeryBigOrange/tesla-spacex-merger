@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-15",
-  "updated_at": "2026-12-15T09:30:00+08:00",
+  "as_of": "2026-12-16",
+  "updated_at": "2026-12-16T09:20:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-15T22:59:07.000Z",
+      "url": "https://x.com/elonmusk/status/2132973758302548014",
+      "kind": "post",
+      "text": {
+        "zh": "希望本周开始向美国孩子发放 @SpaceX 股票。\n\n请尽快为你的孩子报名！",
+        "en": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!"
+      },
+      "note": {
+        "zh": "延续他 11/26 承诺给每个美国孩子两股 SpaceX 的计划（Reuters）。涉及 SPCX 股票，但与合并无关，也不是重启信号。",
+        "en": "Continues his 26 November pledge of two SpaceX shares per US child (Reuters). It concerns SPCX stock but is unrelated to the merger and not a restart signal."
+      }
+    },
+    {
+      "date": "2026-12-15T16:11:42.000Z",
+      "url": "https://x.com/elonmusk/status/2132871227039416589",
+      "kind": "post",
+      "text": {
+        "zh": "感谢投票压倒性批准特斯拉监督版 FSD 在欧洲上线（在当地称为辅助驾驶）的欧盟成员国！\n\n特斯拉团队多年来投入大量努力提供所需的支持分析，干得漂亮。",
+        "en": "Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!\n\nGreat work by the amazing Tesla team who have put years of intense effort into providing the supporting analyses needed to achieve"
+      },
+      "note": {
+        "zh": "欧盟 TCMV 表决当天的感谢帖（帖子正文在此截断）。提升特斯拉独立价值，与合并无关。",
+        "en": "Thank-you post on the day of the EU TCMV vote (the post text is truncated here). Supports Tesla's standalone value; unrelated to the merger."
+      }
+    },
     {
       "date": "2026-12-14T18:31:49.000Z",
       "url": "https://x.com/elonmusk/status/2132544101979664398",
