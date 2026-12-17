@@ -1,11 +1,63 @@
 {
-  "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T09:20:00+08:00",
+  "as_of": "2026-12-17",
+  "updated_at": "2026-12-17T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-17T00:45:58.000Z",
+      "url": "https://x.com/elonmusk/status/2133363037746966872",
+      "kind": "post",
+      "text": {
+        "zh": "有意思的分析。\n\n但人应该始终假设失败是默认结果，以免自满和产生理所当然的心态。",
+        "en": "Interesting analysis. \n\nBut one should always assume failure is the default outcome, in order to avoid complacency and entitlement."
+      },
+      "note": {
+        "zh": "引用 ARK 的帖子：对 2036 年前 OpenAI、Anthropic、谷歌、SpaceX 的 AI 竞赛做了 81 次模拟，SpaceX 赢 80 次。涉及 SpaceX 的 AI 叙事，但没有提特斯拉或合并。",
+        "en": "Quoting ARK's post on 81 simulations of the AI race to 2036 (OpenAI, Anthropic, Google, SpaceX), with SpaceX winning 80. It touches SpaceX's AI narrative but does not mention Tesla or the merger."
+      }
+    },
+    {
+      "date": "2026-12-16T16:13:20.000Z",
+      "url": "https://x.com/elonmusk/status/2133234026949595541",
+      "kind": "post",
+      "text": {
+        "zh": "我大约 2009 年第一次见到查理·芒格，他请我和另外两位 CEO 在洛杉矶吃午饭。\n\n那时我非常敬佩查理。他整顿饭都在跟我说特斯拉会失败，是个愚蠢的主意。",
+        "en": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea."
+      },
+      "note": {
+        "zh": "引用一条关于前伯克希尔高管 Todd Combs 评论芒格不听马斯克投资建议的帖子；TipRanks 当天把 TSLA 小跌与这条旧事报道联系起来。与合并无关。",
+        "en": "Quoting a post about former Berkshire executive Todd Combs on Munger ignoring Musk's advice; TipRanks linked TSLA's small dip that day to coverage of this story. Unrelated to the merger."
+      }
+    },
+    {
+      "date": "2026-12-16T15:57:58.000Z",
+      "url": "https://x.com/elonmusk/status/2133230161286049800",
+      "kind": "post",
+      "text": {
+        "zh": "AI 智能体将把通信带宽需求推高 1000 倍以上。利好 Starlink。",
+        "en": "Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink."
+      },
+      "note": {
+        "zh": "引用 Anthropic 关于智能体团队改变研究方式的帖子。是 SpaceX（Starlink）业务叙事，不是合并信号。",
+        "en": "Quoting an Anthropic post on how agent teams are changing research. A SpaceX (Starlink) business narrative, not a merger signal."
+      }
+    },
+    {
+      "date": "2026-12-16T09:54:05.000Z",
+      "url": "https://x.com/elonmusk/status/2133138587227136466",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @altcap：圣诞节记得给孩子领 @SpaceX 股票！账户已开好，需家长认领、验证姓名。",
+        "en": "Repost of @altcap: Make sure you get your kid's @SpaceX shares for Christmas! You must claim your child's acct - it is already open - just verify your name & get investing."
+      },
+      "note": {
+        "zh": "延续向美国孩子发放 SpaceX 股票的计划，与合并无关。",
+        "en": "Continues the plan to distribute SpaceX shares to US children; unrelated to the merger."
+      }
+    },
     {
       "date": "2026-12-15T22:59:07.000Z",
       "url": "https://x.com/elonmusk/status/2132973758302548014",

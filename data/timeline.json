@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T09:20:00+08:00",
+  "as_of": "2026-12-17",
+  "updated_at": "2026-12-17T09:30:00+08:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "status": "confirmed",
+      "title": {
+        "zh": "仍无合并重启迹象；众议院民主党提案冻结 SpaceX 新联邦业务，SPCX 跌 1.37%",
+        "en": "Still no sign of a merger restart; House Democrats propose freezing new federal SpaceX business, SPCX falls 1.37%"
+      },
+      "summary": {
+        "zh": "众议员 Liccardo 等提出《乌克兰卫星通信问责法案》，若通过将暂停 SpaceX 新的联邦资金、NASA 新合同和 FAA/FCC 新许可，直到 Starlink 乌克兰限速调查结束（目前仅为提案）。SPCX 收 147.21 美元（-1.37%），TSLA 收 363.56 美元（-0.72%），比值约 2.47。EDGAR 无合并相关新文件，特斯拉只多一份高管朱晓彤例行减持 Form 4；马斯克约 72 条帖子未提合并。",
+        "en": "Rep. Liccardo and others introduced the Ukraine Satellite Communications Accountability Act, which if enacted would pause new federal funding, new NASA contracts and new FAA/FCC licences for SpaceX until a probe of Starlink restrictions in Ukraine is complete (only a proposal for now). SPCX closed at $147.21 (-1.37%), TSLA at $363.56 (-0.72%), ratio about 2.47. No merger-related EDGAR filings; Tesla only added a routine sale Form 4 from SVP Tom Zhu, and none of Musk's roughly 72 posts mentioned the merger."
+      },
+      "source": "CNBC; Office of Rep. Sam Liccardo; SEC EDGAR; FinancialContent",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
+    },
     {
       "date": "2026-12-15",
       "status": "confirmed",
@@ -10,8 +24,8 @@
         "en": "EU votes to approve Tesla's Assisted Driving (formerly FSD) EU-wide; still no sign of a merger restart"
       },
       "summary": {
-        "zh": "欧盟 TCMV 以合格多数表决同意荷兰 RDW 将特斯拉辅助驾驶授权扩展至全欧，欧委会称 1 月正式通过决定后可部署。TSLA 收 366.65 美元（+1.12%），SPCX 收 149.25 美元（+1.56%）。EDGAR 无合并相关新文件，马斯克未提合并。CNBC 报道再次提到两家公司本月初已终止合并谈判。",
-        "en": "The EU TCMV voted by qualified majority to let the Dutch RDW extend Tesla's Assisted Driving approval EU-wide; the Commission says deployment can follow its formal decision in January. TSLA closed at $366.65 (+1.12%), SPCX at $149.25 (+1.56%). No merger-related EDGAR filings, and Musk did not mention the merger. CNBC's report again noted the companies terminated merger talks earlier this month."
+        "zh": "欧盟 TCMV 以合格多数表决同意荷兰 RDW 将特斯拉辅助驾驶授权扩展至全欧，欧委会称 1 月正式通过决定后可部署。TSLA 收 366.18 美元（+0.99%），SPCX 收 149.25 美元（+1.56%）。EDGAR 无合并相关新文件，马斯克未提合并。CNBC 报道再次提到两家公司本月初已终止合并谈判。",
+        "en": "The EU TCMV voted by qualified majority to let the Dutch RDW extend Tesla's Assisted Driving approval EU-wide; the Commission says deployment can follow its formal decision in January. TSLA closed at $366.18 (+0.99%), SPCX at $149.25 (+1.56%). No merger-related EDGAR filings, and Musk did not mention the merger. CNBC's report again noted the companies terminated merger talks earlier this month."
       },
       "source": "CNBC; Electrek; SEC EDGAR",
       "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
