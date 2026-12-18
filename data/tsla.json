@@ -3,7 +3,7 @@
   "currency": "USD",
   "source": "Yahoo Finance chart",
   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=3mo&interval=1d&includePrePost=false",
-  "fetched_at": "2026-12-18T13:24:37+08:00",
+  "fetched_at": "2026-12-18T20:46:51+08:00",
   "price": 376.03,
   "previous_close": 363.56,
   "change": 12.47,
@@ -269,7 +269,7 @@
       "close": 376.03
     }
   ],
-  "day_high": 381.1,
+  "day_high": 381.11,
   "day_low": 371.08,
   "volume": 25799701
 }
