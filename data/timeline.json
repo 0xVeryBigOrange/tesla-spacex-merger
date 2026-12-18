@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-17",
-  "updated_at": "2026-12-17T09:30:00+08:00",
+  "as_of": "2026-12-18",
+  "updated_at": "2026-12-18T09:15:00+08:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "status": "confirmed",
+      "title": {
+        "zh": "仍无合并重启迹象；SpaceX 获高盛豁免马斯克锁定期用于特朗普账户赠股，TSLA 与 SPCX 双双涨逾 3.4%",
+        "en": "Still no merger restart signal; Goldman waives Musk's SpaceX lock-up for Trump Account share gifts as TSLA and SPCX both rally >3.4%"
+      },
+      "summary": {
+        "zh": "EDGAR 上特斯拉与 SpaceX 均无新文件，两家公司无新声明。SpaceX 公告高盛同意自 12/18 起豁免马斯克 IPO 锁定期中的特定条款，仅限向合资格儿童「特朗普账户」（530A）每人赠与 1 股 A 类股；马斯克在 X 确认将于圣诞节前几天发放。美东 12/17 收盘 TSLA 涨 3.43% 至 376.03 美元（加州无人驾驶测试许可申请报道提振），SPCX 涨 3.53% 至 152.41 美元，TSLA/SPCX 比值约 2.47。",
+        "en": "No new EDGAR filings or statements from Tesla or SpaceX. SpaceX announced Goldman Sachs waived a condition of Musk's IPO lock-up effective Dec 18 solely to contribute one Class A share per eligible child's Trump Account (530A); Musk posted on X that shares will be distributed a few days before Christmas. At the Dec 17 close, TSLA rose 3.43% to $376.03 (boosted by California driverless testing permit reports) and SPCX gained 3.53% to $152.41, keeping the TSLA/SPCX ratio near 2.47."
+      },
+      "source": "PR Newswire; SEC EDGAR; Yahoo Finance; TipRanks",
+      "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html"
+    },
     {
       "date": "2026-12-16",
       "status": "confirmed",
