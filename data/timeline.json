@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-18",
-  "updated_at": "2026-12-18T09:15:00+08:00",
+  "as_of": "2026-12-19",
+  "updated_at": "2026-12-19T09:18:00+08:00",
   "items": [
+    {
+      "date": "2026-12-18",
+      "status": "confirmed",
+      "title": {
+        "zh": "仍无合并重启信号；TSLA 借 Seaport 上调目标价至 483 美元大涨 4.6%，SPCX 四巫日放量收 154 美元",
+        "en": "Still no merger restart signal; TSLA rallies 4.6% as Seaport lifts target to $483 while SPCX closes at $154 on heavy Quad Witching volume"
+      },
+      "summary": {
+        "zh": "SEC EDGAR 上特斯拉与 SpaceX 均无新文件，马斯克全天约 101 条 X 动态零提及合并，仅补充称将随儿童特朗普账户激活每月追加捐赠 SpaceX 股份。美东 12/18 收盘，Seaport Research Partners 将 TSLA 目标价上调至 483 美元（买入）推动 TSLA 大涨 4.60% 至 393.33 美元；SPCX 在四巫日及定向锁定期豁免生效日放量至 3.83 亿股收 154.00 美元（+1.04%），TD Cowen 重申买入与 224 美元目标价；TSLA/SPCX 比值升至约 2.55。",
+        "en": "No new SEC EDGAR filings for Tesla or SpaceX, and ~101 Elon Musk X posts made zero mention of a merger (he only added that he and SpaceX will donate incremental shares monthly as more kids' Trump Accounts are activated). At the Dec 18 close, TSLA jumped 4.60% to $393.33 after Seaport Research Partners raised its target to $483 (Buy), while SPCX gained 1.04% to $154.00 on 383.2M Quad Witching volume as the targeted lock-up waiver took effect and TD Cowen reiterated Buy ($224 target), lifting the TSLA/SPCX ratio to ~2.55."
+      },
+      "source": "SEC EDGAR; Yahoo Finance; MarketBeat; Investing.com",
+      "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-shares-up-46-following-analyst-upgrade-2026-12-18/"
+    },
     {
       "date": "2026-12-17",
       "status": "confirmed",
