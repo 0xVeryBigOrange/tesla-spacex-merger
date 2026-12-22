@@ -1,11 +1,50 @@
 {
-  "as_of": "2026-12-21",
-  "updated_at": "2026-12-21T09:20:00+08:00",
+  "as_of": "2026-12-22",
+  "updated_at": "2026-12-22T09:20:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-21T22:58:56.000Z",
+      "url": "https://x.com/elonmusk/status/2135148038163190229",
+      "kind": "post",
+      "text": {
+        "zh": "同时回收星舰飞船及其助推器之所以如此意义深远，是因为完全可重复使用是人类成为多行星物种所需的根本性突破。",
+        "en": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species"
+      },
+      "note": {
+        "zh": "星舰 Flight 16 成功回收 V3 助推器并部署 24 颗 Starlink V3 卫星后发文，强调完全可重复使用；当日 68 条动态零提及特斯拉合并。",
+        "en": "Posted after Starship Flight 16 caught the V3 booster and deployed 24 Starlink V3 satellites, highlighting full reusability; zero merger mentions across 68 posts."
+      }
+    },
+    {
+      "date": "2026-12-21T21:24:16.000Z",
+      "url": "https://x.com/elonmusk/status/2135124215925707195",
+      "kind": "post",
+      "text": {
+        "zh": "我们抓住了助推器！！🚀🚀❤️❤️",
+        "en": "We caught the Booster!! 🚀🚀❤️❤️"
+      },
+      "note": {
+        "zh": "确认星舰 Flight 16 首次完成 V3 超级重型助推器（Booster 23）塔架回收，获得超 9.1 万点赞。",
+        "en": "Confirmed the first Version 3 Super Heavy booster (Booster 23) tower catch on Starship Flight 16 (>91K likes)."
+      }
+    },
+    {
+      "date": "2026-12-21T16:31:59.000Z",
+      "url": "https://x.com/elonmusk/status/2135050659636400221",
+      "kind": "post",
+      "text": {
+        "zh": "每个月，随着更多儿童注册账户，他们都将各自获得两股 SpaceX 股票。",
+        "en": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares"
+      },
+      "note": {
+        "zh": "配合超 920 万名美国儿童特朗普账户（530A）收到 SpaceX 赠股发布，说明后续按月持续发放机制。",
+        "en": "Posted alongside the initial SpaceX share distribution to >9.2M American children's Trump Accounts (530A), detailing ongoing monthly distributions."
+      }
+    },
     {
       "date": "2026-12-20T21:04:12.000Z",
       "url": "https://x.com/elonmusk/status/2134756778826990060",

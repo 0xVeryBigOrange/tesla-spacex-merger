@@ -1,7 +1,49 @@
 {
-  "as_of": "2026-12-19",
-  "updated_at": "2026-12-19T09:18:00+08:00",
+  "as_of": "2026-12-22",
+  "updated_at": "2026-12-22T09:20:00+08:00",
   "items": [
+    {
+      "date": "2026-12-21",
+      "status": "confirmed",
+      "title": {
+        "zh": "星舰 Flight 16 盘后升空：V3 助推器首获 Mechazilla 回收、24 颗 Starlink V3 入轨",
+        "en": "Starship Flight 16 launches post-close: first V3 booster catch by Mechazilla, 24 Starlink V3 satellites deployed"
+      },
+      "summary": {
+        "zh": "美东 12/21 16:13（常规收盘后），SpaceX 从 Starbase 发射星舰 Flight 16：首次使用 V3 超级重型助推器（Booster 23）完成发射塔「筷子」回收（总第 4 次助推器回收），Ship 43 顺利进入约 275 公里轨道并部署全部 24 颗 Starlink V3 卫星，正处于约 21 小时在轨滑行阶段，拟于美东 12/22 挑战首次飞船本体塔架回收。与特斯拉合并无关，但属 SPCX 核心基本面里程碑。",
+        "en": "At 4:13 PM ET on Dec 21 (after regular market close), SpaceX launched Starship Flight 16 from Starbase: Booster 23 became the first Version 3 Super Heavy booster caught by Mechazilla (4th booster catch overall), while Ship 43 entered a ~275 km orbit and deployed all 24 Starlink V3 satellites ahead of a ~21-hour coast toward the first-ever upper-stage tower catch attempt on Dec 22 ET. Unrelated to a Tesla merger, but a major standalone SPCX milestone."
+      },
+      "source": "SpaceX; Space.com; Reuters",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "confirmed",
+      "title": {
+        "zh": "超过 920 万名美国儿童特朗普账户（530A）收到 SpaceX 赠股（每人 2 股）",
+        "en": "Over 9.2 million American children's Trump Accounts (530A) receive 2 SpaceX shares each"
+      },
+      "summary": {
+        "zh": "SpaceX 与马斯克启动首批特朗普账户（530A）赠股发放，向超过 920 万名符合条件的美国儿童账户各存入 2 股 SpaceX 股票（SpaceX 与马斯克各赠 1 股），马斯克表示后续每月将持续向新注册儿童发放。",
+        "en": "SpaceX and Elon Musk completed the initial Trump Account (530A) share distribution, depositing two shares of SpaceX stock (one from SpaceX, one from Musk) into more than 9.2 million eligible American children's accounts, with monthly distributions planned for newly enrolled children."
+      },
+      "source": "SpaceX; Elon Musk (X); MoneyTimes",
+      "url": "https://www.moneytimes.com/articles/60826/20261221/spacex-shares-reach-trump-accounts-most-accounts-remain-unclaimed.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "confirmed",
+      "title": {
+        "zh": "SpaceX 总裁 Gwynne Shotwell 提交 Form 144：拟按 10b5-1 计划减持 123,970 股（约 1,909 万美元）",
+        "en": "SpaceX President Gwynne Shotwell files Form 144 for proposed sale of 123,970 shares (~$19.09M) under 10b5-1 plan"
+      },
+      "summary": {
+        "zh": "SEC EDGAR 显示，SpaceX 董事兼总裁/COO Gwynne Shotwell 于 12/21 提交 Form 144（编号 0001950047-26-012541），拟于 12/21 左右通过摩根士丹利出售 123,970 股 SpaceX 普通股（总市值约 1,909 万美元），系依据 2026/06/23 预先设立的 Rule 10b5-1 交易计划。当日 TSLA 与 SPCX 均无 8-K/13D 等合并相关申报。",
+        "en": "SEC EDGAR shows SpaceX Director & President/COO Gwynne Shotwell filed Form 144 (0001950047-26-012541) on Dec 21 for a proposed sale of 123,970 SpaceX common shares (~$19.09M aggregate market value) via Morgan Stanley under a pre-scheduled Rule 10b5-1 plan adopted June 23, 2026. Neither Tesla nor SpaceX filed any merger-related 8-K or 13D."
+      },
+      "source": "SEC EDGAR (Form 144)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/0001950047-26-012541-index.htm"
+    },
     {
       "date": "2026-12-18",
       "status": "confirmed",
