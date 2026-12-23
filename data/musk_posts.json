@@ -1,11 +1,24 @@
 {
-  "as_of": "2026-12-22",
-  "updated_at": "2026-12-22T09:20:00+08:00",
+  "as_of": "2026-12-23",
+  "updated_at": "2026-12-23T09:15:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-22T20:02:16.000Z",
+      "url": "https://x.com/elonmusk/status/2135465970013499459",
+      "kind": "post",
+      "text": {
+        "zh": "今天标志着人类历史上首次将一枚轨道级火箭完整回收！！飞船和助推器状态都很良好，都将再次飞行。可重复使用是让人类成为多行星物种所需的根本性突破，因为用一次性火箭在现实中几乎不可能做到。祝贺不可思议的 SpaceX 团队！史上最棒的火箭工程师。✨ Ad Astra ✨",
+        "en": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. \n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨"
+      },
+      "note": {
+        "zh": "星舰 Flight 16 完成 Ship 43 塔架捕获与全箭双回收后发文庆祝（超 17 万赞）；当日发帖与转发聚焦星舰回收及特斯拉自动驾驶，零提及特斯拉与 SpaceX 合并。",
+        "en": "Posted to celebrate Starship Flight 16's Ship 43 tower catch and full-stack double catch (>170K likes); his Dec 22 posts focused on Starship reusability and Tesla self-driving, with zero mention of a Tesla–SpaceX merger."
+      }
+    },
     {
       "date": "2026-12-21T22:58:56.000Z",
       "url": "https://x.com/elonmusk/status/2135148038163190229",

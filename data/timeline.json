@@ -1,7 +1,35 @@
 {
-  "as_of": "2026-12-22",
-  "updated_at": "2026-12-22T09:20:00+08:00",
+  "as_of": "2026-12-23",
+  "updated_at": "2026-12-23T09:15:00+08:00",
   "items": [
+    {
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "zh": "美银重申 SPCX 买入/目标价 $275；Piper Sandler 等四家投行更新 TSLA 目标价，均未计入合并重启",
+        "en": "BofA reiterates SPCX Buy/$275; Piper Sandler and three other banks update TSLA targets with no merger catalyst"
+      },
+      "summary": {
+        "zh": "美东 12/22，美银证券（Ronald Epstein）重申 SpaceX（SPCX）买入评级与 $275 目标价。同日四家华尔街机构更新特斯拉（TSLA）评级与目标价：Piper Sandler 维持买入并上调目标价至 $490（原 $475）、RBC 维持买入/$480、巴克莱维持买入/$450、摩根大通维持持有并上调目标价至 $385（原 $380）。TSLA 收报 $392.16（+0.16%），TSLA/SPCX 比值升至 2.61。",
+        "en": "On Dec 22 ET, Bank of America Securities (Ronald Epstein) reiterated Buy on SpaceX (SPCX) with a $275 price target. The same day, four Wall Street desks updated Tesla (TSLA): Piper Sandler (Buy, $475→$490), RBC Capital (Buy, $480), Barclays (Buy, $450), and J.P. Morgan (Hold, $380→$385). TSLA closed at $392.16 (+0.16%), nudging the TSLA/SPCX ratio to 2.61."
+      },
+      "source": "StockAnalysis (TipRanks)",
+      "url": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "title": {
+        "zh": "星舰 Flight 16 实现人类首次全箭「双回收」：Ship 43 在轨 21 小时后被 Starbase 发射塔捕获",
+        "en": "Starship Flight 16 achieves history's first full-stack 'double catch' as Ship 43 is caught by the Starbase tower"
+      },
+      "summary": {
+        "zh": "美东 12/22，在轨滑行约 21 小时后，星舰 Flight 16 上级飞船 Ship 43 成功重返大气层并返回德州 Starbase 发射场，被 Mechazilla 塔架「筷子」精准捕获。继 12/21 V3 助推器 Booster 23 回收后，SpaceX 首次完成轨道级火箭两级全部塔架回收。SPCX 常规收盘报 $150.35（-0.94%），盘后反弹至 $152.00（+1.10%）。与特斯拉合并无关，但为 SpaceX 独立基本面重大里程碑。",
+        "en": "On Dec 22 ET, after ~21 hours in orbit, Starship Flight 16's upper stage (Ship 43) reentered Earth's atmosphere and was caught by the Mechazilla tower arms at Starbase, Texas. Following Dec 21's Booster 23 catch, SpaceX achieved the first full recovery of both stages of an orbital-class launch vehicle. SPCX closed regular trading at $150.35 (-0.94%) and rebounded to $152.00 (+1.10%) after hours. Unrelated to a Tesla merger, but a major standalone SpaceX milestone."
+      },
+      "source": "SpaceX; Spaceflight Now; Elon Musk (X)",
+      "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+    },
     {
       "date": "2026-12-21",
       "status": "confirmed",
