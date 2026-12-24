@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-23",
-  "updated_at": "2026-12-23T09:15:00+08:00",
+  "as_of": "2026-12-24",
+  "updated_at": "2026-12-24T09:15:00+08:00",
   "items": [
+    {
+      "date": "2026-12-23",
+      "status": "confirmed",
+      "title": {
+        "zh": "SPCX 借星舰「双回收」放量大涨 3.03% 收 $154.91，TSLA 收 $394.02；双方 SEC 均无新披露，合并持续静默",
+        "en": "SPCX rallies 3.03% to $154.91 on Starship 'double catch' volume surge, TSLA closes $394.02; no new SEC filings as merger talks stay silent"
+      },
+      "summary": {
+        "zh": "美东 12/23，市场消化星舰 Flight 16 全箭双回收里程碑，SPCX 放量大涨 3.03% 收报 $154.91（成交 1.12 亿股），且解禁后无新增 Form 144/Form 4 内部人抛售报备。同日特斯拉在奥斯汀完成首批私人 Cybercab 交付，TSLA 收报 $394.02（+0.47%），TSLA/SPCX 比值由 2.61 收窄至 2.54；TSLA 30 天 IV 降至 36.8%、IV Rank 跌至 0。直查 SEC EDGAR，双方 12/23 均无新 8-K/13D/委托书申报，无任何合并重启迹象。",
+        "en": "On Dec 23 ET, investors priced in Starship Flight 16's full-stack double catch, sending SPCX up 3.03% to $154.91 on 112.1M volume with no new post-lockup Form 144/Form 4 insider sale filings. Tesla delivered its first private Cybercab in Austin as TSLA closed at $394.02 (+0.47%), narrowing the TSLA/SPCX ratio from 2.61 to 2.54 while TSLA 30-day IV dropped to 36.8% (IV Rank 0). Direct SEC EDGAR checks confirmed no new Dec 23 8-K, 13D, or proxy filings for either company and zero merger restart signals."
+      },
+      "source": "Yahoo Finance; SEC EDGAR; The Motley Fool; OptionCharts",
+      "url": "https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/"
+    },
     {
       "date": "2026-12-22",
       "status": "confirmed",
