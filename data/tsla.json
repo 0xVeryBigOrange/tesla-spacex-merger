@@ -3,19 +3,15 @@
   "currency": "USD",
   "source": "Yahoo Finance chart",
   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=3mo&interval=1d&includePrePost=false",
-  "fetched_at": "2026-12-25T01:16:32+08:00",
-  "price": 394.73,
+  "fetched_at": "2026-12-25T06:56:09+08:00",
+  "price": 393.52,
   "previous_close": 394.02,
-  "change": 0.71,
-  "change_percent": 0.18,
+  "change": -0.5,
+  "change_percent": -0.13,
   "trading_date": "2026-12-24",
-  "market_time": "2026-12-24T17:16:30+00:00",
+  "market_time": "2026-12-24T18:00:00+00:00",
   "exchange": "NasdaqGS",
   "history": [
-    {
-      "date": "2026-09-24",
-      "close": 377.94
-    },
     {
       "date": "2026-09-25",
       "close": 372.11
@@ -270,10 +266,10 @@
     },
     {
       "date": "2026-12-24",
-      "close": 394.73
+      "close": 393.52
     }
   ],
   "day_high": 399.41,
   "day_low": 393.03,
-  "volume": 10019789
+  "volume": 13762933
 }
