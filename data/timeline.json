@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-24",
-  "updated_at": "2026-12-24T09:15:00+08:00",
+  "as_of": "2026-12-25",
+  "updated_at": "2026-12-25T09:18:00+08:00",
   "items": [
+    {
+      "date": "2026-12-24",
+      "status": "confirmed",
+      "title": {
+        "zh": "平安夜半日市 SPCX 收 $155.15 获 Stifel 上调目标价至 $225，TSLA 收 $393.52；Shotwell 披露 10b5-1 减持与公益赠股，合并持续静默",
+        "en": "Christmas Eve half-day: SPCX closes $155.15 as Stifel raises target to $225, TSLA closes $393.52; Shotwell discloses 10b5-1 sale/gift while merger talks stay silent"
+      },
+      "summary": {
+        "zh": "美东 12/24 平安夜半日市（13:00 EST 收盘），SPCX 微涨 0.15% 收 $155.15，TSLA 微跌 0.13% 收 $393.52，TSLA/SPCX 比值维持 2.54，双方 30 天 IV Rank 均处于 0.0% 低位。Stifel 借星舰 Flight 16 双回收将 SPCX 目标价由 $190 上调至 $225（买入），William Blair 维持买入；SEC EDGAR 显示 SpaceX 总裁 Gwynne Shotwell 于 12/23 申报 Form 4（12/21 按 6 月设立的 10b5-1 计划行权减持 123,970 股约 1,887 万美元，并捐赠 652,598 股）。特斯拉与 SpaceX 均无新 8-K/13D/委托书或合并重启迹象。",
+        "en": "In Dec 24's Christmas Eve half-day session (1:00 PM EST close), SPCX edged up 0.15% to $155.15 and TSLA dipped 0.13% to $393.52, keeping the TSLA/SPCX ratio at 2.54 with 30-day IV Rank at 0.0% for both. Stifel lifted its SPCX target from $190 to $225 (Buy) after Starship Flight 16's double catch while William Blair maintained Buy. SEC EDGAR showed a Dec 23 Form 4 from SpaceX President Gwynne Shotwell covering Dec 21 Rule 10b5-1 option-exercise sales of 123,970 shares (~$18.87M) plus 652,598 shares donated as charitable gifts. Neither company showed any new 8-K/13D/proxy filing or merger restart signal."
+      },
+      "source": "Yahoo Finance; SEC EDGAR; StockAnalysis; OptionCharts",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-raises-spacex-stock-target-122057560.html"
+    },
     {
       "date": "2026-12-23",
       "status": "confirmed",

@@ -1,11 +1,24 @@
 {
-  "as_of": "2026-12-24",
-  "updated_at": "2026-12-24T09:15:00+08:00",
+  "as_of": "2026-12-25",
+  "updated_at": "2026-12-25T09:18:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-24T16:32:59.000Z",
+      "url": "https://x.com/elonmusk/status/2136138076024140104",
+      "kind": "post",
+      "text": {
+        "zh": "Cybercab 或许能做到每加仑等效 200 英里（200 MPGe）。",
+        "en": "200 Miles per gallon equivalent might be possible for Cybercab"
+      },
+      "note": {
+        "zh": "美东 12/24 平安夜发文谈 Cybercab 能效，同日另发文称赞 Tesla FSD v15.2 与 Grok 4.8，并转发星舰运力排名及儿童获赠 SpaceX 股票动态；过去 24 小时全程零提及特斯拉与 SpaceX 合并或估值框架。",
+        "en": "Posted on Christmas Eve (Dec 24 ET) on Cybercab efficiency, alongside posts praising Tesla FSD v15.2 and Grok 4.8 and reposts on Starship payload rank and children's SpaceX-share gifts; zero mention of a Tesla–SpaceX merger over the past 24 hours."
+      }
+    },
     {
       "date": "2026-12-23T18:30:49.000Z",
       "url": "https://x.com/elonmusk/status/2135805341401329983",
