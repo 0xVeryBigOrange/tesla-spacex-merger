@@ -1,11 +1,37 @@
 {
-  "as_of": "2026-12-25",
-  "updated_at": "2026-12-25T09:18:00+08:00",
+  "as_of": "2026-12-26",
+  "updated_at": "2026-12-26T09:15:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
   },
   "posts": [
+    {
+      "date": "2026-12-25T18:29:55.000Z",
+      "url": "https://x.com/elonmusk/status/2136529889599602826",
+      "kind": "post",
+      "text": {
+        "zh": "换个角度把棋盘倒过来看：如果现在的超级智能（SI）公司必须从零创办 SpaceX 和特斯拉，它们能做到吗？\n\n顺便一提，我当初创办 OpenAI 只是个副业，单纯是因为 Larry Page 当时似乎不在乎安全，还说我支持人类是「物种歧视者」！后来 Anthropic 又从 OpenAI 分拆出来，诸如此类……",
+        "en": "One way to think about it is to turn the chess board around. If the current SI companies had to create SpaceX and Tesla, could they do it?\n\nAnd, btw, I created OpenAI as a side hustle simply because Larry Page didn’t seem to care about safety (at the time, anyway) and called me a speciesist for being pro-human! Then Anthropic spun out of OpenAI, etc …"
+      },
+      "note": {
+        "zh": "美东 12/25 圣诞节发文（超 2 万赞），在讨论 AI 竞争格局时将 SpaceX 与特斯拉并列提及，但仅作独立工业成就对比，未提及任何合并或重启谈判。",
+        "en": "Posted Dec 25 ET (>20K likes) referencing SpaceX and Tesla together as standalone industrial achievements in an AI competition debate, with zero mention of a merger or renewed talks."
+      }
+    },
+    {
+      "date": "2026-12-25T17:03:59.000Z",
+      "url": "https://x.com/elonmusk/status/2136508265571721228",
+      "kind": "post",
+      "text": {
+        "zh": "说清楚一点，我的意思是现在 SpaceX 在 22 万张 GB300 上训练一个约 130T token 规模的 3.6T 循环（k=2）模型，只需要大约 20 天。我们从第一性原理出发的 C/C++ 技术栈效率正在显现成效。\n\n如果用笨重的旧 JAX 技术栈——不仅扩展不到约 4.5 万张 GPU 以上，还有一堆其他问题——那得花超过 6 个月！",
+        "en": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+      },
+      "note": {
+        "zh": "美东 12/25 发文披露 SpaceX 独立 AI 训练算力进展（超 3.2 万赞）；同日另称 SpaceX 持续降低训练算力能耗并称星舰将「离谱地超出量级」，全程聚焦独立执行，零提及合并。",
+        "en": "Posted Dec 25 ET (>32K likes) detailing SpaceX's standalone AI training compute progress; also praised SpaceX's training power efficiency and Starship's scale that day, with zero mention of a Tesla–SpaceX merger."
+      }
+    },
     {
       "date": "2026-12-24T16:32:59.000Z",
       "url": "https://x.com/elonmusk/status/2136138076024140104",
