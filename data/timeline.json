@@ -1,7 +1,21 @@
 {
-  "as_of": "2026-12-26",
-  "updated_at": "2026-12-26T09:15:00+08:00",
+  "as_of": "2026-12-27",
+  "updated_at": "2026-12-27T09:20:00+08:00",
   "items": [
+    {
+      "date": "2026-12-26",
+      "status": "confirmed",
+      "title": {
+        "zh": "圣诞周末：EDGAR 无新申报，合并相关报道均为 12/7 终止的复述；预测市场 2028/1/1 前合并概率约 50%",
+        "en": "Christmas weekend: no new EDGAR filings; merger stories rehash the Dec 7 termination; prediction markets ~50% on a merger by Jan 1, 2028"
+      },
+      "summary": {
+        "zh": "美东 12/25–26 休市。SEC EDGAR 显示特斯拉最新申报仍为 12/18 Form 4，SpaceX 最新仍为 12/23 Form 4，无新 8-K/13D/委托书。Crypto Briefing 12/26 文章复述合并因估值分歧搁置，并列出预测市场赔率：2027/7/1 前 27%，2028/1/1 前 50%。马斯克 X 动态聚焦 FSD v15.2 与 SpaceX AI 团队，未提合并。",
+        "en": "US markets closed Dec 25–26. SEC EDGAR shows Tesla's latest filing is still a Dec 18 Form 4 and SpaceX's a Dec 23 Form 4, with no new 8-K/13D/proxy. A Dec 26 Crypto Briefing article restated that the merger was shelved over valuation disputes and listed prediction-market odds of 27% by Jul 1, 2027 and 50% by Jan 1, 2028. Musk's X activity focused on FSD v15.2 and SpaceX's AI team, with no merger mention."
+      },
+      "source": "SEC EDGAR; Crypto Briefing",
+      "url": "https://cryptobriefing.com/musks-spacex-tesla-merger-plan-reportedly-shelved-over-valuation-disputes/"
+    },
     {
       "date": "2026-12-24",
       "status": "confirmed",
