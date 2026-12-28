@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-27",
-  "updated_at": "2026-12-27T09:20:00+08:00",
+  "as_of": "2026-12-28",
+  "updated_at": "2026-12-28T09:30:00+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1065,6 +1065,20 @@
       },
       "source": "X posts by @TEDchris and @elonmusk",
       "url": "https://x.com/elonmusk/status/1816355857728209020"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克：SpaceX 将向新认领 Trump 账户的美国儿童每人再转 2 股",
+        "en": "Musk: SpaceX will transfer 2 shares to each newly claimed children's Trump Account"
+      },
+      "summary": {
+        "zh": "马斯克在 X 发文称，SpaceX 将尽快向上周首次派发后才认领账户的每位美国儿童转 2 股，是 12/21 首轮派发（约 920 万名儿童）的延续。这与合并无关，截至 12/28 合并谈判仍未见重启迹象。",
+        "en": "Musk posted on X that SpaceX will, as soon as possible, transfer 2 shares to every American child whose account was claimed after last week's initial distribution. It continues the Dec 21 first round (about 9.2M children). It is unrelated to the merger, which still shows no restart signals as of Dec 28."
+      },
+      "source": "Elon Musk post on X",
+      "url": "https://x.com/elonmusk/status/2137009519335182585"
     }
   ]
 }

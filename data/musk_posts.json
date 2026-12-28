@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-27",
-  "updated_at": "2026-12-27T09:20:00+08:00",
+  "as_of": "2026-12-28",
+  "updated_at": "2026-12-28T09:30:00+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
@@ -1170,6 +1170,19 @@
       "note": {
         "zh": "2024 年回复 TED 的 Chris Anderson 关于把各家公司并到一起的建议。原则上不反对，但怀疑有没有务实或合法的办法。当时没有交易。可与 2026 年他因 AI、机器人和芯片重叠而改口对照。",
         "en": "A 2024 reply to TED's Chris Anderson about folding the companies together. Not opposed in principle, but unsure there was a pragmatic or legal way. There was no transaction then. It contrasts with his 2026 comments as the AI, robotics and chip overlap grew."
+      }
+    },
+    {
+      "date": "2026-12-27T02:15:47.000Z",
+      "url": "https://x.com/elonmusk/status/2137009519335182585",
+      "kind": "post",
+      "text": {
+        "zh": "SpaceX 会尽快向上周首次转股之后才认领账户的每位美国儿童转 2 股",
+        "en": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week"
+      },
+      "note": {
+        "zh": "延续 12/21 的儿童 Trump 账户派股（SPCX 相关），没有提到合并。",
+        "en": "Continues the Dec 21 Trump Account share distribution to children (SPCX-related); no mention of the merger."
       }
     }
   ]
