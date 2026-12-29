@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-28",
-  "updated_at": "2026-12-28T09:30:00+08:00",
+  "as_of": "2026-12-29",
+  "updated_at": "2026-12-29T09:20:00+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1079,6 +1079,20 @@
       },
       "source": "Elon Musk post on X",
       "url": "https://x.com/elonmusk/status/2137009519335182585"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "confirmed",
+      "title": {
+        "zh": "Forbes 评论：特斯拉与 SpaceX 合并「没死，只是搁置」（观点）",
+        "en": "Forbes commentary: the Tesla–SpaceX merger is 'shelved, not dead' (opinion)"
+      },
+      "summary": {
+        "zh": "Forbes 记者 Alan Ohnsman 发文认为，合并传闻在 8/1 至 12/3 间把 TSLA 推高约 37%，让 SpaceX 买不起；投资者认为 2027 年有两条路可能让交易回来：TSLA 大幅变便宜，或机器人/Robotaxi 业务拿出明确成效。文章也引述并购学者的看法：火箭公司与车企合并的协同效应有限。文章本身已发表属实，但内容是评论观点，不是公司方面的重启信号。",
+        "en": "Forbes's Alan Ohnsman argued that merger talk lifted TSLA about 37% between Aug 1 and Dec 3, pricing it out of SpaceX's reach, and that investors see two ways back to a deal in 2027: a much cheaper Tesla, or clear evidence that its robots and robotaxis are working. It also quotes merger academics who see few obvious savings in combining a rocket maker with a carmaker. The article's publication is confirmed, but its content is commentary, not a restart signal from either company."
+      },
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-28",
-  "updated_at": "2026-12-28T09:30:00+08:00",
+  "as_of": "2026-12-29",
+  "updated_at": "2026-12-29T09:20:00+08:00",
   "headline": {
-    "zh": "周一开盘前仍无合并重启迹象：SPCX $155.15、TSLA $393.52（12/24 收盘，比值 2.54）；马斯克称 SpaceX 将向新认领 Trump 账户的美国儿童再发 2 股，零提及合并",
-    "en": "Still no merger restart signals before Monday's open: SPCX $155.15, TSLA $393.52 (Dec 24 closes, ratio 2.54); Musk says SpaceX will send 2 shares to newly claimed children's Trump Accounts, with no merger mention"
+    "zh": "仍无合并重启迹象：TSLA 周一跌 1.95% 至 $385.83，SPCX 跌 0.44% 至 $154.47，比值降到 2.50；Forbes 评论称合并「只是搁置」，属观点",
+    "en": "Still no merger restart signals: TSLA fell 1.95% to $385.83 on Monday and SPCX fell 0.44% to $154.47, pushing the ratio down to 2.50; a Forbes piece calls the merger 'shelved, not dead', which is opinion"
   },
   "summary": {
-    "zh": "截至 2026-12-28 09:30（新加坡时间；美东 12/28 周一尚未开盘），特斯拉与 SpaceX 合并谈判自 12/7 终止、双方特别委员会解散后，仍无任何重启迹象。直查 SEC EDGAR：特斯拉（CIK 0001318605）最新申报仍为 12/18 Form 4，SpaceX（CIK 0001181412）最新仍为 12/23 Form 4；没有新的 8-K、13D、委托书，也没有公司声明或特别委员会重组的报道。X 上的合并讨论多为复盘和个人看法，其中一条「谈判可能重回桌面」的帖子没有给出来源，属未证实传闻。马斯克过去一天发文称，SpaceX 将尽快向上周首次派发之后才认领账户的美国儿童每人转 2 股；另有 FSD v15.2 转发和 SpaceX/特斯拉软件的回复，全程未提合并。行情仍沿用美东 12/24 收盘：SPCX $155.15，TSLA $393.52，比值 2.54。",
-    "en": "As of 2026-12-28 09:30 SGT (Monday Dec 28 has not opened in the US yet), Tesla–SpaceX merger talks still show no restart signals since the Dec 7 termination and the disbanding of both special committees. Direct SEC EDGAR checks: Tesla's (CIK 0001318605) latest filing is still the Dec 18 Form 4, and SpaceX's (CIK 0001181412) the Dec 23 Form 4. There is no new 8-K, 13D or proxy, no company statement, and no report of special committees being re-formed. Merger talk on X is mostly recaps and opinion; one post claiming talks 'could be back on the table' cites no source and is unverified rumor. Over the past day Musk posted that SpaceX will, as soon as possible, transfer 2 shares to every American child whose account was claimed after last week's initial distribution, alongside FSD v15.2 reposts and replies about SpaceX/Tesla software, with no merger mention. Prices still reflect the Dec 24 closes: SPCX $155.15, TSLA $393.52, ratio 2.54."
+    "zh": "截至 2026-12-29 09:20（新加坡时间），特斯拉与 SpaceX 合并谈判自 12/7 终止、双方特别委员会解散后，仍无任何重启迹象。直查 SEC EDGAR：特斯拉（CIK 0001318605）最新申报仍为 12/18 Form 4，SpaceX（CIK 0001181412）最新仍为 12/23 Form 4；没有新的 8-K、13D、委托书，也没有公司声明或特别委员会重组的报道。Forbes 12/28 发文《Musk’s SpaceX-Tesla Megamerger Isn’t Dead. It’s Just Shelved》，认为 2027 年有两条路可能让交易回来：特斯拉股价大幅变便宜，或机器人/Robotaxi 业务拿出明确成效。这是评论观点，不是重启消息。马斯克过去一天主要转发 FSD 相关内容；他回复 Polymarket 称下一代 Grok 模型「只在 SpaceX、特斯拉和可信伙伴内部做 beta 测试」，属于两家公司之间的业务往来，未提合并。美东 12/28 收盘：TSLA $385.83（-1.95%），SPCX $154.47（-0.44%），比值 2.50。",
+    "en": "As of 2026-12-29 09:20 SGT, Tesla–SpaceX merger talks still show no restart signals since the Dec 7 termination and the disbanding of both special committees. Direct SEC EDGAR checks: Tesla's (CIK 0001318605) latest filing is still the Dec 18 Form 4, and SpaceX's (CIK 0001181412) the Dec 23 Form 4. There is no new 8-K, 13D or proxy, no company statement, and no report of special committees being re-formed. Forbes published 'Musk's SpaceX-Tesla Megamerger Isn't Dead. It's Just Shelved' on Dec 28, arguing there are two ways back to a deal in 2027: a much cheaper Tesla, or clear evidence that its robots and robotaxis are working. That is commentary, not news of a restart. Over the past day Musk mostly reposted FSD content; replying to Polymarket, he said the next Grok model is 'just beta testing within SpaceX, Tesla and trusted partners', a business tie between the two companies with no merger mention. Dec 28 ET closes: TSLA $385.83 (-1.95%), SPCX $154.47 (-0.44%), ratio 2.50."
   },
   "points": [
     {
@@ -15,24 +15,24 @@
       "en": "[Confirmed] Still no restart signals: EDGAR shows Tesla's latest filing is the Dec 18 Form 4 and SpaceX's the Dec 23 Form 4; there is no new 8-K/13D/proxy, company statement, or committee re-formation."
     },
     {
-      "zh": "【已确认】马斯克 12/27 发文：SpaceX 将尽快向上周首次派发后才认领 Trump 账户（530A）的每位美国儿童转 2 股，是 12/21 首轮派发（约 920 万名儿童）的延续，与合并无关。",
-      "en": "[Confirmed] Musk posted on Dec 27 that SpaceX will soon transfer 2 shares to every American child whose Trump Account (530A) was claimed after last week's first distribution. It continues the Dec 21 first round (about 9.2M children) and is unrelated to the merger."
+      "zh": "【观点】Forbes（Alan Ohnsman，12/28）：合并「没死，只是搁置」。文章称合并传闻在 8/1 至 12/3 间把 TSLA 推高约 37%，让 SpaceX 买不起；2027 年重启要么靠 TSLA 大跌，要么靠机器人/Robotaxi 证明成效。文中也引述并购学者的看法：火箭公司和车企合并的协同效应有限。",
+      "en": "[Opinion] Forbes (Alan Ohnsman, Dec 28): the merger is 'not dead, just shelved'. It says merger talk lifted TSLA about 37% between Aug 1 and Dec 3, pricing it out of SpaceX's reach, and that a 2027 revival needs either a much cheaper Tesla or proof that the robots and robotaxis work. It also quotes merger academics who see few obvious savings in combining a rocket maker with a carmaker."
     },
     {
-      "zh": "【传闻/观点】X 上有帖子称「合并谈判可能重回桌面」，但没有来源，所引「特斯拉周涨 9%」也与 12/24 收盘数据不符，视为未证实。其余讨论多为复盘：按 12/24 收盘比值 2.54，对比谈判破裂时据称约 3.1 的估值分歧。",
-      "en": "[Rumor/opinion] A post on X claimed talks 'could be back on the table' but cited no source, and its claimed '9% weekly Tesla rally' does not match the Dec 24 closes, so treat it as unverified. Most other talk is recap, comparing the 2.54 ratio at the Dec 24 close with the roughly 3.1x valuation gap reported when talks broke down."
+      "zh": "【已确认】马斯克 12/29 回复 Polymarket，称下一代 Grok 模型「只在 SpaceX、特斯拉和可信伙伴内部 beta 测试」，显示两家公司 AI 业务继续往来，但没有涉及合并。",
+      "en": "[Confirmed] On Dec 29 Musk replied to Polymarket that the next Grok model is 'just beta testing within SpaceX, Tesla and trusted partners', showing continued AI ties between the companies but nothing about a merger."
     },
     {
-      "zh": "重启要盯的：特斯拉/SpaceX 新 8-K 或委托书、特别委员会重组、马斯克在 X 上重提合并、主流媒体（Reuters/Bloomberg/FT/WSJ）的重启报道、TSLA/SPCX 比值明显回到 3 附近。",
-      "en": "What would signal a restart: a new Tesla/SpaceX 8-K or proxy, special committees being re-formed, Musk raising the merger again on X, restart reports from major outlets (Reuters/Bloomberg/FT/WSJ), or the TSLA/SPCX ratio moving back toward 3."
+      "zh": "【已确认】TSLA 周一下跌的公开解读：Q4 交付报告临近（Visible Alpha 一致预期约 47.96 万辆）、Austin 郊区 Cybercab 服务在 12/15 事故后暂停，以及合并告吹后溢价消退（IBTimes 报道）。",
+      "en": "[Confirmed] Public explanations for Monday's TSLA drop: the upcoming Q4 delivery report (Visible Alpha consensus about 479,600), the pause of Cybercab service in Austin suburbs after a Dec 15 incident, and the merger premium fading after talks collapsed (IBTimes report)."
     },
     {
-      "zh": "下一交易日为美东 12/28（周一），年末交易周流动性偏低。",
-      "en": "The next trading day is Monday Dec 28 ET, in a thin year-end week."
+      "zh": "重启要盯的：特斯拉/SpaceX 新 8-K 或委托书、特别委员会重组、马斯克在 X 上重提合并、主流媒体（Reuters/Bloomberg/FT/WSJ）的重启报道、TSLA/SPCX 比值明显变化（Forbes 观点认为 TSLA 变便宜是重启路径之一）。1 月初的 Q4 交付数据是近期关键事件。",
+      "en": "What would signal a restart: a new Tesla/SpaceX 8-K or proxy, special committees being re-formed, Musk raising the merger again on X, restart reports from major outlets (Reuters/Bloomberg/FT/WSJ), or a clear shift in the TSLA/SPCX ratio (Forbes's view is that a cheaper Tesla is one path back). Q4 deliveries in early January are the key near-term event."
     }
   ],
   "tsla_analysis": {
-    "zh": "行情（美东 12/28 周一尚未开盘，沿用 12/24 平安夜半日市收盘）：TSLA 收 $393.52（-0.13%）。SPCX 收 $155.15（+$0.24 / +0.15%，盘后 $154.99），市值约 2.11 万亿美元，StockAnalysis 显示分析师平均目标价 $254.10。TSLA/SPCX 比值 2.54。休市期间没有新的分析师评级或目标价变动。\n\n期权：休市没有新数据，沿用 12/24 收盘（OptionCharts）。TSLA 30 天 IV 37.67%，IV Rank 5.08%，成交 put/call 0.48；SPCX 30 天 IV 38.73%，IV Rank 1.06%，成交 put/call 0.48。两只标的的 IV 都接近低位，sell-put 权利金偏薄，年末流动性也低。以上仅为公开数据整理，不构成投资或期权交易建议。",
-    "en": "Price action (Monday Dec 28 has not opened in the US; data is the Dec 24 Christmas Eve half-day close): TSLA closed at $393.52 (-0.13%). SPCX closed at $155.15 (+$0.24 / +0.15%, after-hours $154.99), with a market cap of about $2.11T and an average analyst target of $254.10 per StockAnalysis. TSLA/SPCX ratio 2.54. There were no new analyst rating or target changes during the holiday break.\n\nOptions: no new data while markets were closed, so the Dec 24 close still applies (OptionCharts). TSLA 30-day IV 37.67%, IV Rank 5.08%, volume put/call 0.48. SPCX 30-day IV 38.73%, IV Rank 1.06%, volume put/call 0.48. IV on both names is near its lows, so sell-put premiums are thin, and year-end liquidity is low. Public data summary only—not investment or options advice."
+    "zh": "行情（美东 12/28 周一收盘，StockAnalysis）：TSLA 收 $385.83（-$7.69 / -1.95%），日内区间 $379.78–$391.25，盘后 $385.02。SPCX 收 $154.47（-$0.68 / -0.44%），日内 $152.48–$156.75，成交约 5,024 万股，市值约 2.10 万亿美元。TSLA/SPCX 比值从 2.54 降到 2.50。今天没有查到新的分析师评级或目标价变动。\n\n期权（OptionCharts，12/28）：TSLA 30 天 IV 42.6%，IV Rank 23，成交约 138 万张，put/call 0.59；SPCX 30 天 IV 42.0%，IV Rank 5，成交约 78.2 万张，put/call 0.40。TSLA 的 IV 和 IV Rank 都比 12/24（37.67% / 5.08）明显抬升，Q4 交付前 sell-put 权利金比上周厚一些；SPCX 的 IV Rank 仍在低位。以上仅为公开数据整理，不构成投资或期权交易建议。",
+    "en": "Price action (Dec 28 ET close, StockAnalysis): TSLA closed at $385.83 (-$7.69 / -1.95%), with a day range of $379.78–$391.25 and after-hours at $385.02. SPCX closed at $154.47 (-$0.68 / -0.44%), day range $152.48–$156.75, volume about 50.24M shares, market cap about $2.10T. The TSLA/SPCX ratio fell from 2.54 to 2.50. No new analyst rating or target changes were found today.\n\nOptions (OptionCharts, Dec 28): TSLA 30-day IV 42.6%, IV Rank 23, about 1.38M contracts traded, put/call 0.59. SPCX 30-day IV 42.0%, IV Rank 5, about 781.9K contracts, put/call 0.40. TSLA's IV and IV Rank rose clearly from Dec 24 (37.67% / 5.08), so sell-put premiums are somewhat richer heading into Q4 deliveries; SPCX's IV Rank remains low. This is a summary of public data, not investment or options-trading advice."
   }
 }
