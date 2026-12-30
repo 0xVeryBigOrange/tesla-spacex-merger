@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29",
-  "updated_at": "2026-12-29T09:20:00+08:00",
+  "as_of": "2026-12-30",
+  "updated_at": "2026-12-30T09:20:26+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
@@ -1196,6 +1196,45 @@
       "note": {
         "zh": "回复 Polymarket 关于下一代 Grok 模型即将发布的帖子。显示 SpaceX（含 xAI）与特斯拉之间的 AI 业务往来，没有提到合并。",
         "en": "A reply to a Polymarket post about the next Grok model's release. It shows the AI ties between SpaceX (including xAI) and Tesla, with no mention of the merger."
+      }
+    },
+    {
+      "date": "2026-12-29T23:54:03.000Z",
+      "url": "https://x.com/elonmusk/status/2138061014746997185",
+      "kind": "post",
+      "text": {
+        "zh": "让月球文明拥有互联网和 GPS 很重要！",
+        "en": "Important to have Internet & GPS for the Moon civilization!"
+      },
+      "note": {
+        "zh": "引用一条介绍 SpaceX 向 FCC 申请 Lunarlink 月球卫星许可的帖子；SpaceX 独立业务，未提合并。",
+        "en": "Quoted a post about SpaceX asking the FCC to license Lunarlink moon satellites; standalone SpaceX business, with no mention of a merger."
+      }
+    },
+    {
+      "date": "2026-12-29T15:03:52.000Z",
+      "url": "https://x.com/elonmusk/status/2137927590468071681",
+      "kind": "reply",
+      "text": {
+        "zh": "@cb_doge 月球上的城市需要通信和定位（GPS）",
+        "en": "@cb_doge The cities on the Moon will need communications and positioning (GPS)"
+      },
+      "note": {
+        "zh": "回复 @cb_doge 关于 SpaceX 拟建 605 颗卫星 Lunarlink 网络的帖子，随后也转发了相关报道；与合并无关。",
+        "en": "Reply to @cb_doge about SpaceX's proposed 605-satellite Lunarlink network; he also reposted related coverage. Unrelated to the merger."
+      }
+    },
+    {
+      "date": "2026-12-29T05:33:30.000Z",
+      "url": "https://x.com/elonmusk/status/2137784052581339511",
+      "kind": "reply",
+      "text": {
+        "zh": "@YahooFinance 据我所知，我们支付的价格和其他人一样。英伟达对定价一致性要求很严格。\n\n我们正在和英伟达开发 VR 的 Starmind 版本，但这是公开信息。",
+        "en": "@YahooFinance As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. \n\nWe are developing the Starmind version of the VR with Nvidia, but that’s public knowledge."
+      },
+      "note": {
+        "zh": "回应 Yahoo Finance 关于英伟达对待 SpaceX 的报道，否认 SpaceX 获得特殊价格；与合并无关。",
+        "en": "Response to a Yahoo Finance post about Nvidia's treatment of SpaceX, disputing that SpaceX gets special pricing; unrelated to the merger."
       }
     }
   ]

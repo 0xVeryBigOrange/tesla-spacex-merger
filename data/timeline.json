@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29",
-  "updated_at": "2026-12-29T09:20:00+08:00",
+  "as_of": "2026-12-30",
+  "updated_at": "2026-12-30T09:20:26+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1093,6 +1093,48 @@
       },
       "source": "Forbes",
       "url": "https://www.forbes.com/sites/alanohnsman/2026/12/28/musks-spacex-tesla-megamerger-isnt-dead-its-just-shelved/"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "title": {
+        "zh": "ARK 的 Brett Winton 预测特斯拉与 SpaceX 3–6 个月内重启合并谈判（观点）",
+        "en": "ARK's Brett Winton predicts Tesla–SpaceX merger talks could resume within 3–6 months (opinion)"
+      },
+      "summary": {
+        "zh": "Winton 在 CNBC 采访中表示，他认为双方可能在 3–6 个月内回到谈判桌，合并对两家公司的股东都有利。这是观点，不是重启消息；两家公司均未确认重启计划，谈判自 12/7 起仍处于终止状态。Benzinga 同日报道，Polymarket 上 2027 年底前宣布交易的概率为 54%。",
+        "en": "In a CNBC interview, Winton said he expects both sides could return to the table within three to six months and that a merger would benefit both sets of shareholders. This is an opinion, not news of a restart; neither company has confirmed plans to resume, and talks remain terminated since Dec 7. Benzinga reported the same day that Polymarket put the odds of a deal announcement by the end of 2027 at 54%."
+      },
+      "source": "24/7 Wall St.; Benzinga",
+      "url": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "title": {
+        "zh": "SpaceX 申请 FCC 许可建设 Lunarlink 月球通信网络；SPCX 盘中冲高后收平",
+        "en": "SpaceX seeks FCC approval for Lunarlink moon network; SPCX gives back intraday gains to close flat"
+      },
+      "summary": {
+        "zh": "SpaceX 向 FCC 申请建设由 605 颗卫星组成的 Lunarlink 通信网络。SPCX 盘中最高 $159.05，最终收于 $154.50（+0.02%），成交约 7,050 万股。TD Cowen 同日重申买入和 $224 目标价。这是 SpaceX 的独立业务，与合并无关。",
+        "en": "SpaceX asked the FCC for permission to build Lunarlink, a communications network of 605 satellites. SPCX rose as high as $159.05 intraday and closed at $154.50 (+0.02%) on about 70.50M shares. TD Cowen reiterated Buy and a $224 target the same day. This is standalone SpaceX business, unrelated to the merger."
+      },
+      "source": "Benzinga; StockAnalysis; Investing.com",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64483130/spacex-stock-rises-as-company-seeks-approval-for-moon-satellite-network"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "title": {
+        "zh": "NHTSA 将特斯拉电子门把手调查扩大至约 370 万辆车",
+        "en": "NHTSA expands Tesla electronic door-handle investigation to about 3.7 million vehicles"
+      },
+      "summary": {
+        "zh": "NHTSA 将该调查升级为工程分析，范围从约 17.4 万辆 2021 款 Model Y 扩大到 2013–2026 年款的多个车型，工程分析阶段可能带来召回要求。TSLA 当日收 $384.24（-0.41%）。与合并无关。",
+        "en": "NHTSA upgraded the investigation to an engineering analysis, expanding it from about 174,000 2021 Model Y vehicles to several model lines from 2013–2026. An engineering analysis can lead to a recall request. TSLA closed at $384.24 (-0.41%) that day. Unrelated to the merger."
+      },
+      "source": "Electrek; StockAnalysis",
+      "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
     }
   ]
 }
