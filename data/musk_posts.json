@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30",
-  "updated_at": "2026-12-30T09:20:26+08:00",
+  "as_of": "2026-12-31",
+  "updated_at": "2026-12-31T09:14:31+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
@@ -1235,6 +1235,32 @@
       "note": {
         "zh": "回应 Yahoo Finance 关于英伟达对待 SpaceX 的报道，否认 SpaceX 获得特殊价格；与合并无关。",
         "en": "Response to a Yahoo Finance post about Nvidia's treatment of SpaceX, disputing that SpaceX gets special pricing; unrelated to the merger."
+      }
+    },
+    {
+      "date": "2026-12-30T18:14:58.000Z",
+      "url": "https://x.com/elonmusk/status/2138338069463912780",
+      "kind": "reply",
+      "text": {
+        "zh": "@SERobinsonJr 《纽约时报》贩卖半真半假的话和赤裸裸的谎言。2013 年，他们发表了一篇完全捏造的报道，称特斯拉耗尽电量、不得不被拖走，而车辆日志证明这是假的！彻头彻尾的垃圾媒体。\n\n关于 Grok，我们用约 130 万亿个 token 进行训练。极少数的 Anthropic 编程示例无关紧要。\n\n最近是我本人因为一场我称之为「受污染数据」的争议，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用。明确地说，不是他们切断了我们，是我切断了他们。\n\n绝不能认定任何经 Anthropic、OpenAI 或 Google 处理过的 SpaceX/特斯拉数据，就以任何方式或形式归它们所有；正如使用其他软件应用做工程工作，并不意味着那家公司现在拥有你的知识产权！\n\n这对所有人来说都是不可能接受的情况，因为最终所有数据都会混入多个 AI/SI 程序的内容，谁都没法再用这些数据做任何事。这显然很荒谬。\n\n与 Anthropic 的争议很快以合乎常理的方式解决了，我在几天内恢复了使用权限。特斯拉上周与 Anthropic 签署了长期使用协议，双方关系非常积极。",
+        "en": "@SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. \n\nI was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. \n\nIt simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\n\nThis is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.\n\nThe dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive."
+      },
+      "note": {
+        "zh": "回应《纽约时报》关于 SpaceX 使用 Anthropic 模型训练 Grok、特斯拉也短暂失去 Claude 的报道。涉及两家公司共同的 AI 工具使用情况，未提及合并。",
+        "en": "Response to The New York Times report that SpaceX used Anthropic's models to train Grok and that Tesla also briefly lost Claude. It concerns AI tool use at both companies and does not mention a merger."
+      }
+    },
+    {
+      "date": "2026-12-31T01:01:31.000Z",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "kind": "post",
+      "text": {
+        "zh": "新的 Grok 模型在一些真实的特斯拉/SpaceX 工程基准测试中，现在已经超过所有已公开发布的前沿模型，而且还在不断进步。\n\n叫它 Grok 5 是合理的。\n\n我们已经向少数选定用户开放 Grok 5 测试版，以收集关于还有哪些不完善之处需要解决的反馈。",
+        "en": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed."
+      },
+      "note": {
+        "zh": "显示 SpaceX 旗下的 Grok 与特斯拉、SpaceX 两家公司工程工作的联系；未提及合并。",
+        "en": "Shows the link between SpaceX's Grok and engineering work at both Tesla and SpaceX; no mention of a merger."
       }
     }
   ]

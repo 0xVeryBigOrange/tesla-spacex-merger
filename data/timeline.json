@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30",
-  "updated_at": "2026-12-30T09:20:26+08:00",
+  "as_of": "2026-12-31",
+  "updated_at": "2026-12-31T09:14:31+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1135,6 +1135,48 @@
       },
       "source": "Electrek; StockAnalysis",
       "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "confirmed",
+      "title": {
+        "zh": "《纽约时报》报道 SpaceX 用 Anthropic 模型训练 Grok，特斯拉曾短暂失去 Claude；马斯克反驳",
+        "en": "New York Times reports SpaceX used Anthropic models to train Grok and Tesla briefly lost Claude; Musk disputes it"
+      },
+      "summary": {
+        "zh": "《纽约时报》援引现任和前任员工报道，SpaceX 一年多来使用 Anthropic 的模型改进 Grok，11 月特斯拉工程师也因此数天无法使用 Claude；这是媒体援引匿名消息源的报道。同一天，马斯克在 X 上表示，是他本人因数据争议短暂切断两家公司对 Anthropic 的使用，几天内恢复，特斯拉上周已与 Anthropic 签署长期协议。马斯克发表回应这一事实已确认。SPCX 当日收跌 2.27% 至 $151.00。此事不代表合并谈判重启。",
+        "en": "The New York Times reported, citing current and former employees, that SpaceX used Anthropic's models to improve Grok for more than a year and that Tesla engineers lost access to Claude for a few days in November; that account is based on the newspaper's anonymous sources. The same day Musk said on X that he himself briefly cut off Anthropic at both companies over a data dispute, restored access within days, and that Tesla signed a long-term agreement with Anthropic last week; his response is confirmed. SPCX closed down 2.27% at $151.00. This does not indicate a restart of merger talks."
+      },
+      "source": "Electrek; Reuters; X",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "confirmed",
+      "title": {
+        "zh": "Baird 维持特斯拉中性评级及 $375 目标价，称合并破裂后投资者关注点转移（观点）",
+        "en": "Baird keeps Tesla at Neutral with $375 target, says investor focus shifted after merger talks ended (opinion)"
+      },
+      "summary": {
+        "zh": "Baird 表示，自合并谈判终止以来，特斯拉跑赢标普 500，投资者关注点已转向机器人出租车和 Optimus。该机构预计机器人出租车 2027 年不会对特斯拉盈利作出实质贡献，并认为 2027 年底 Optimus 首次对外销售是重要催化剂。这是分析师观点，不是合并重启信号。",
+        "en": "Baird said Tesla has outperformed the S&P 500 since merger talks ended and that investor focus has shifted to robotaxis and Optimus. It does not expect robotaxis to contribute materially to Tesla's earnings in 2027 and sees the first external Optimus sales in late 2027 as a major catalyst. This is an analyst opinion, not a sign of a merger restart."
+      },
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "confirmed",
+      "title": {
+        "zh": "MarketWatch：SpaceX 合并这张「安全网」消失，特斯拉须用业绩证明自己（观点）",
+        "en": "MarketWatch: with the SpaceX merger 'safety net' gone, Tesla must deliver results (opinion)"
+      },
+      "summary": {
+        "zh": "MarketWatch 引述 GraniteShares 首席执行官 Will Rhind 称，没有了 SpaceX 合并谈判的支撑，特斯拉必须按自身价值定价，2027 年投资者将看重实际里程碑。这是评论，文中称合并计划至少暂时被搁置。",
+        "en": "MarketWatch quoted GraniteShares CEO Will Rhind as saying that, without the support of SpaceX merger talks, Tesla has to be valued on its own and that in 2027 investors will focus on actual milestones. This is commentary; the article describes the merger plans as shelved, at least for now."
+      },
+      "source": "MarketWatch (via Morningstar)",
+      "url": "https://www.morningstar.com/news/marketwatch/2026123093/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality"
     }
   ]
 }
