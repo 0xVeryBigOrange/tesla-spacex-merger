@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31",
-  "updated_at": "2026-12-31T09:14:31+08:00",
+  "as_of": "2027-01-01",
+  "updated_at": "2027-01-01T09:17:37+08:00",
   "intro": {
     "zh": "在这次检索范围内，马斯克几乎没有用自己的原创长文在 X 上宣布或详述 Tesla 与 SpaceX 的合并。实质性表态主要出现在 2026-10-20 的 SpaceX 财报电话会和 2026-11-18 的 DealBook 峰会；在 X 上，他多半是转发别人整理的原话。下面按时间从新到旧，列出资料中与合并、或与两家公司业务纽带有关的帖子。时间显示为亚洲/新加坡。",
     "en": "In the posts reviewed for this dossier, Musk barely used an original long post on X to announce or spell out a Tesla–SpaceX merger. The substantive comments were at the SpaceX earnings call on 20 October 2026 and the DealBook Summit on 18 November 2026. On X he mostly reposted other people's transcripts. Below, newest first, are the posts in the dossier that relate to the merger or to business ties between the two companies. Times are shown in Asia/Singapore."
@@ -1261,6 +1261,45 @@
       "note": {
         "zh": "显示 SpaceX 旗下的 Grok 与特斯拉、SpaceX 两家公司工程工作的联系；未提及合并。",
         "en": "Shows the link between SpaceX's Grok and engineering work at both Tesla and SpaceX; no mention of a merger."
+      }
+    },
+    {
+      "date": "2026-12-31T03:59:25.000Z",
+      "url": "https://x.com/elonmusk/status/2138485147838107998",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @TrumpAccounts：来自 @elonmusk 和 @SpaceX 的两股 SpaceX 股票已存入另外近 500 万个特朗普账户！\n\n感谢 @elonmusk 履行承诺，随着账户陆续领取，继续向特朗普账户赠送 SpaceX 股票。\n\n如果你还没有为孩子领取特朗普账户，请今天就领取！其他账户在领取后仍有资格获得这份捐赠！",
+        "en": "RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into an additional nearly 5 million Trump Accounts! \n\nThank you, @elonmusk for delivering on your promise to continue to give SpaceX shares to Trump Accounts as accounts get claimed. \n\nIf you haven’t already, claim your child’s Trump Account today. Additional accounts are still eligible to receive this donation once they are claimed!"
+      },
+      "note": {
+        "zh": "对应 SpaceX 12 月 30 日披露的马斯克慈善赠股 Form 4；不是减持，与合并无关。",
+        "en": "Related to Musk's charitable gift disclosed in SpaceX's Dec 30 Form 4; not a sale and unrelated to the merger."
+      }
+    },
+    {
+      "date": "2026-12-31T21:00:40.000Z",
+      "url": "https://x.com/elonmusk/status/2138742155451703787",
+      "kind": "repost",
+      "text": {
+        "zh": "转发 @spacexai：Grok 5 在 SpaceX 和特斯拉的真实工程基准测试中超过其他所有前沿模型，并以 60 分位居 Artificial Analysis 上最强的模型之列。\n\n这使 SpaceX 进入超级智能公司前三。 https://t.co/bLqXJYMtf9",
+        "en": "RT @spacexai: Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9"
+      },
+      "note": {
+        "zh": "体现两家公司的工程测试共用 Grok 5；未提及合并。",
+        "en": "Shows Grok 5 being used on both companies' engineering benchmarks; no mention of a merger."
+      }
+    },
+    {
+      "date": "2026-12-31T21:39:33.000Z",
+      "url": "https://x.com/elonmusk/status/2138751939575746665",
+      "kind": "post",
+      "text": {
+        "zh": "重要的是，Grok 5 在帮助你进行 AI/SI 工作方面没有被削弱，并在这方面排名世界第一。\n\n正如特斯拉将所有专利开源、SpaceX 甚至为直接竞争的卫星星座提供发射服务一样，我们相信应该帮助自己所在领域的其他人。\n\nhttps://t.co/vKdjKT83OU",
+        "en": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. \n\nhttps://t.co/vKdjKT83OU"
+      },
+      "note": {
+        "zh": "将特斯拉和 SpaceX 的开放做法并列举例；未提及合并。",
+        "en": "Cites Tesla and SpaceX together as examples of openness; no mention of a merger."
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31",
-  "updated_at": "2026-12-31T09:14:31+08:00",
+  "as_of": "2027-01-01",
+  "updated_at": "2027-01-01T09:17:37+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1177,6 +1177,62 @@
       },
       "source": "MarketWatch (via Morningstar)",
       "url": "https://www.morningstar.com/news/marketwatch/2026123093/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "confirmed",
+      "title": {
+        "zh": "马斯克披露向特朗普账户慈善赠出 4,112,128 股 SPCX",
+        "en": "Musk discloses charitable gift of 4,112,128 SPCX shares for Trump Accounts"
+      },
+      "summary": {
+        "zh": "SpaceX 于美东 12 月 30 日披露 Form 4：马斯克通过可撤销信托于 12 月 29 日赠出 4,112,128 股 A 类股，用于特朗普账户。交易代码为 G，价格为零，不是市场减持，与合并无关。",
+        "en": "SpaceX disclosed a Form 4 on Dec 30 ET: through his revocable trust, Musk gifted 4,112,128 Class A shares on Dec 29 for Trump Accounts. The transaction code is G and the price is zero. It was not a market sale and is unrelated to the merger."
+      },
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/tm2632913-1_4seq1.xml"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "confirmed",
+      "title": {
+        "zh": "《华尔街日报》2027 年展望：若 SpaceX 估值进一步提高，与特斯拉合并会更容易（观点）",
+        "en": "WSJ 2027 outlook: a Tesla merger would be easier if SpaceX's valuation rises further (opinion)"
+      },
+      "summary": {
+        "zh": "凤凰网 12 月 31 日转述《华尔街日报》2027 年科技展望：许多投资者仍希望两家公司在 2027 年合并，双方继续在得州大型芯片工厂及其他项目上合作；文章认为 SpaceX 估值进一步提高会让交易更容易。这是媒体观点，未报道谈判重启。",
+        "en": "On Dec 31 ifeng summarized The Wall Street Journal's 2027 technology outlook: many investors still hope the companies merge in 2027, and the two continue to cooperate on the large Texas chip plant and other projects. The article said a further increase in SpaceX's valuation would make a deal easier. This is media commentary; it did not report a resumption of talks."
+      },
+      "source": "WSJ via ifeng",
+      "url": "https://tech.ifeng.com/c/8zIdOrkIfh2"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "confirmed",
+      "title": {
+        "zh": "GLJ Research 维持特斯拉卖出评级、$25 目标价，上调 Q4 交付预测（观点）",
+        "en": "GLJ Research keeps Tesla at Sell with $25 target and raises Q4 delivery estimate (opinion)"
+      },
+      "summary": {
+        "zh": "StockAnalysis 显示 GLJ Research 12 月 31 日维持 TSLA 卖出评级和 $25 目标价。GLJ 同日根据对奥斯汀产量的重新估计，将 Q4 交付预测从 46.7 万辆上调至 48.4 万辆。特斯拉 Q4 交付数据预计 1 月 2 日公布。",
+        "en": "StockAnalysis shows GLJ Research maintained Sell and a $25 target on TSLA on Dec 31. The same day, based on a revised estimate of Austin production, GLJ raised its Q4 delivery forecast from 467,000 to 484,000 vehicles. Tesla's Q4 deliveries are expected on Jan 2."
+      },
+      "source": "GLJ Research; StockAnalysis",
+      "url": "https://glj-research.com/category/company-notes/"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "confirmed",
+      "title": {
+        "zh": "2026 年末收盘：TSLA $389.99（+0.63%），SPCX $152.34（+0.89%）；TSLA 全年下跌逾 13%",
+        "en": "2026 year-end close: TSLA $389.99 (+0.63%), SPCX $152.34 (+0.89%); TSLA down more than 13% for the year"
+      },
+      "summary": {
+        "zh": "两只股票在 2026 年最后一个交易日均小幅上涨，TSLA/SPCX 为 2.56。Yahoo Finance 报道特斯拉经历上市以来第二差的一年。",
+        "en": "Both stocks rose slightly on the last trading day of 2026, and TSLA/SPCX was 2.56. Yahoo Finance reported that Tesla had its second-worst year since going public."
+      },
+      "source": "Yahoo Finance; StockAnalysis",
+      "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
     }
   ]
 }
