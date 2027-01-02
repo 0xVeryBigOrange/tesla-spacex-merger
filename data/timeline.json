@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01",
-  "updated_at": "2027-01-01T09:17:37+08:00",
+  "as_of": "2027-01-02",
+  "updated_at": "2027-01-02T10:20:00+08:00",
   "items": [
     {
       "date": "2026-12-26",
@@ -1233,6 +1233,20 @@
       },
       "source": "Yahoo Finance; StockAnalysis",
       "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "confirmed",
+      "title": {
+        "zh": "元旦休市期间无重启迹象：两家公司无新 SEC 申报，马斯克未提合并",
+        "en": "No restart signals over the New Year's holiday: no new SEC filings from either company, and Musk did not mention the merger"
+      },
+      "summary": {
+        "zh": "美股 1 月 1 日休市。SEC EDGAR 上特斯拉最新申报仍为 12 月 18 日 Form 4，SpaceX 仍为 12 月 30 日 Form 4。马斯克当日 X 动态以 Grok 5 和特斯拉超充为主。特斯拉 Q4 交付数据预计美东 1 月 2 日公布。",
+        "en": "US markets were closed on Jan 1. On SEC EDGAR, Tesla's latest filing is still the Dec 18 Form 4 and SpaceX's is still the Dec 30 Form 4. Musk's X activity that day centered on Grok 5 and Tesla Superchargers. Tesla's Q4 deliveries are expected on Jan 2 ET."
+      },
+      "source": "SEC EDGAR; X (@elonmusk)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=&dateb=&owner=include&count=40#2027-01-01"
     }
   ]
 }
